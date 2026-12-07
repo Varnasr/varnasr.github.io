@@ -6,7 +6,7 @@ The suggested GitHub Pages address, once she approves it, is <https://varnasr.gi
 
 ## Files
 
-- `index.html` is the whole site, with markup and CSS together. There is no external JavaScript, and there are no trackers.
+- `index.html` is the whole site, with markup and CSS together. There is no external JavaScript, and there are no trackers. The Projects section sits just after Start here. To add a project, copy an existing `<li>` in the right group under `#projects`.
 - `assets/avatar.jpg` is Varna's portrait, saved from the Linktree header.
 - `assets/og-image.png` is the 1200 by 630 image used when the link is shared.
 - `update-links.md` is the short procedure for adding a new PolicyGrounds essay at the top of Start here, after an Instagram post goes out.
