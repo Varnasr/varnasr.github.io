@@ -1,46 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Varna Sri Raman | Essays, projects, policy and impact</title>
-  <meta name="description" content="Development economist and author of The Measurement Trap. A free MEL 101 email course, essays at PolicyGrounds, and open civic data tools.">
+  <title>Varna Sri Raman | Development economist, essays and a free MEL course</title>
+  <meta name="description" content="Development economist (PhD, TISS) and author of The Measurement Trap. MEL 101, a free email course on monitoring and evaluation, plus PolicyGrounds essays and open civic data tools.">
+  <meta name="author" content="Varna Sri Raman">
   <link rel="canonical" href="https://varnasr.github.io/">
   <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
   <link rel="apple-touch-icon" href="assets/avatar.jpg">
-  <meta name="theme-color" content="#F3EEE5">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Varna Sri Raman | Essays, projects, policy and impact">
-  <meta property="og:description" content="Development economist and author of The Measurement Trap. A free MEL 101 email course, essays at PolicyGrounds, and open civic data tools.">
+  <link rel="alternate" type="application/rss+xml" title="PolicyGrounds" href="https://www.policygrounds.press/rss">
+  <meta name="theme-color" content="#F3EEE5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17130F" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Varna Sri Raman">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Varna Sri Raman | Development economist, essays and a free MEL course">
+  <meta property="og:description" content="MEL 101, a free email course on monitoring and evaluation, plus PolicyGrounds essays and open civic data tools.">
   <meta property="og:url" content="https://varnasr.github.io/">
   <meta property="og:image" content="https://varnasr.github.io/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Varna Sri Raman, development economist and author of The Measurement Trap">
+  <meta property="profile:first_name" content="Varna">
+  <meta property="profile:last_name" content="Sri Raman">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Varna Sri Raman | Essays, projects, policy and impact">
-  <meta name="twitter:description" content="Development economist and author of The Measurement Trap. A free MEL 101 email course, essays at PolicyGrounds, and open civic data tools.">
+  <meta name="twitter:creator" content="@Varna">
+  <meta name="twitter:title" content="Varna Sri Raman | Development economist, essays and a free MEL course">
+  <meta name="twitter:description" content="MEL 101, a free email course on monitoring and evaluation, plus PolicyGrounds essays and open civic data tools.">
   <meta name="twitter:image" content="https://varnasr.github.io/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Varna Sri Raman, development economist and author of The Measurement Trap">
+  <!-- Analytics: put the GoatCounter code here (for example "varnasr") to switch counting on. Empty means off. -->
+  <meta name="goatcounter" content="">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://varnasr.github.io/#person",
-    "name": "Varna Sri Raman",
+    "@type": "ProfilePage",
+    "@id": "https://varnasr.github.io/#page",
     "url": "https://varnasr.github.io/",
-    "image": "https://varnasr.github.io/assets/avatar.jpg",
-    "description": "Development economist (PhD, TISS) and author of The Measurement Trap.",
-    "email": "varna.sr@gmail.com",
-    "jobTitle": "Development economist",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "TISS"
+    "name": "Varna Sri Raman",
+    "inLanguage": "en-IN",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://varnasr.github.io/#person",
+      "name": "Varna Sri Raman",
+      "url": "https://varnasr.github.io/",
+      "image": "https://varnasr.github.io/assets/avatar.jpg",
+      "description": "Development economist (PhD, TISS) and author of The Measurement Trap.",
+      "email": "varna.sr@gmail.com",
+      "jobTitle": "Development economist",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tata Institute of Social Sciences" },
+      "knowsAbout": ["Development economics", "Monitoring and evaluation", "Indian public policy", "Civic technology"],
+      "sameAs": [
+        "https://www.instagram.com/varnasriraman",
+        "https://x.com/Varna",
+        "https://www.threads.com/@varnasriraman",
+        "https://www.linkedin.com/in/varna",
+        "https://github.com/Varnasr",
+        "https://varna.substack.com",
+        "https://www.policygrounds.press"
+      ]
     },
-    "sameAs": [
-      "https://www.instagram.com/varnasriraman",
-      "https://x.com/Varna",
-      "https://www.threads.com/@varnasriraman",
-      "https://www.linkedin.com/in/varna"
-    ]
+    "hasPart": {
+      "@type": "Course",
+      "name": "MEL 101",
+      "url": "https://varnasr.github.io/mel-101/",
+      "description": "A free email course on the basics of monitoring, evaluation and learning.",
+      "provider": { "@id": "https://varnasr.github.io/#person" }
+    }
   }
   </script>
   <style>
@@ -51,11 +79,29 @@
   --muted: #5E574F;
   --line: #E0D8CC;
   --accent: #8F3D2C;
+  --accent-ink: #FFFFFF;
   --accent-soft: #F3E4DD;
-  --shadow: 0 1px 2px rgba(28, 24, 20, 0.06);
+  --field: #FFFFFF;
+  --field-line: #B9AEA0;
+  --shadow: 0 1px 2px rgba(28, 24, 20, 0.06), 0 4px 14px rgba(28, 24, 20, 0.04);
   --radius: 14px;
   --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
-  --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17130F;
+    --paper: #211C18;
+    --ink: #F1EAE0;
+    --muted: #B9AEA0;
+    --line: #3A322B;
+    --accent: #E39B80;
+    --accent-ink: #17130F;
+    --accent-soft: #2F2320;
+    --field: #17130F;
+    --field-line: #5A5047;
+    --shadow: none;
+  }
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -64,19 +110,16 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   line-height: 1.45;
 }
 a { color: inherit; }
 .page {
-  width: min(26rem, calc(100% - 2rem));
+  width: min(40rem, calc(100% - 2rem));
   margin: 0 auto;
   padding: 1.5rem 0 3rem;
 }
-header {
-  text-align: center;
-  margin-bottom: 1.5rem;
-}
+header { text-align: center; margin-bottom: 1.5rem; }
 .avatar {
   width: 5.25rem;
   height: 5.25rem;
@@ -93,20 +136,15 @@ h1 {
   font-size: 2.05rem;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  margin: 0 0 0.55rem;
+  margin: 0 0 0.5rem;
 }
 .bio {
-  margin: 0 auto 1.15rem;
-  max-width: 22rem;
+  margin: 0 auto 1rem;
+  max-width: 27rem;
   color: var(--muted);
-  font-size: 1.02rem;
   line-height: 1.45;
 }
-.socials {
-  display: flex;
-  justify-content: center;
-  gap: 0.45rem;
-}
+.socials { display: flex; justify-content: center; gap: 0.45rem; }
 .socials a {
   display: inline-flex;
   align-items: center;
@@ -119,84 +157,89 @@ h1 {
   border: 1px solid var(--line);
   text-decoration: none;
 }
-.socials a:hover,
-.socials a:focus-visible {
-  color: var(--accent);
-  border-color: var(--accent);
-}
-.socials a:focus-visible,
-.links a:focus-visible,
-.more > summary:focus-visible {
+.socials a:hover { color: var(--accent); border-color: var(--accent); }
+a:focus-visible, summary:focus-visible, button:focus-visible, input:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
-section { margin: 0 0 1.75rem; }
-
-h3 {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 1.02rem;
-  margin: 0 0 0.55rem;
-  color: var(--muted);
-}
-.group { margin: 0 0 1.15rem; }
-.group:last-child { margin-bottom: 0; }
-.more .group { margin-top: 0.9rem; }
-.more .group:first-of-type { margin-top: 0.15rem; }
-.links .title + .meta { margin-top: 0.1rem; }
+section { margin: 0 0 2.25rem; }
 h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
   font-family: var(--serif);
   font-weight: 400;
-  font-size: 1.28rem;
-  margin: 0 0 0.8rem;
-  color: var(--ink);
+  font-size: 1.3rem;
+  margin: 0 0 0.9rem;
 }
-.links {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
+h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+h3 {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 1.4rem 0 0.6rem;
 }
+.count { font-weight: 400; color: var(--muted); }
+.links { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
 .links a {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 0.15rem;
+  gap: 0.2rem;
   min-height: 3.35rem;
-  padding: 0.85rem 1rem;
+  height: 100%;
+  padding: 0.85rem 2.4rem 0.85rem 1rem;
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   text-decoration: none;
-  color: var(--ink);
-  transition: border-color 0.15s ease, background 0.15s ease;
+  transition: border-color 0.15s ease, transform 0.15s ease;
 }
-.links a:hover {
-  border-color: var(--accent);
+.links a::after {
+  content: "";
+  position: absolute;
+  right: 1.05rem;
+  top: 50%;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-top: 1.5px solid var(--muted);
+  border-right: 1.5px solid var(--muted);
+  transform: translateY(-50%) rotate(45deg);
+}
+.links a:hover { border-color: var(--accent); transform: translateY(-1px); }
+.links a:hover::after { border-color: var(--accent); }
+.links .title { font-family: var(--serif); font-size: 1.05rem; line-height: 1.32; }
+.links .meta { font-size: 0.8rem; color: var(--muted); line-height: 1.4; }
+.links .kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.links a.featured { border: 1.5px solid var(--accent); background: var(--paper); }
+.links a.featured .title { font-size: 1.16rem; }
+.grid .meta {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.tag {
+  display: inline-block;
+  padding: 0 0.35rem;
+  border-radius: 5px;
   background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
 }
-.links a.featured {
-  border-color: var(--accent);
-  border-width: 1.5px;
-  padding: 1rem 1.05rem;
-  min-height: 4rem;
-}
-.links .meta {
-  display: block;
-  font-size: 0.78rem;
-  letter-spacing: 0.01em;
-  color: var(--muted);
-}
-.links .title {
-  font-family: var(--serif);
-  font-size: 1.05rem;
-  line-height: 1.35;
-}
-.links a.featured .title {
-  font-size: 1.14rem;
+@media (min-width: 640px) {
+  .grid { grid-template-columns: 1fr 1fr; }
 }
 .more { margin-top: 0.6rem; }
 .more > summary {
@@ -205,61 +248,47 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 3.35rem;
-  padding: 0.85rem 1rem;
+  gap: 0.75rem;
+  min-height: 3.1rem;
+  padding: 0.75rem 1rem;
   border: 1px dashed var(--accent);
   border-radius: var(--radius);
-  background: transparent;
   color: var(--accent);
   font-family: var(--serif);
-  font-size: 1.05rem;
+  font-size: 1.02rem;
 }
+.more > summary .count { margin-left: auto; font-family: var(--sans); font-size: 0.85rem; }
 .more > summary::-webkit-details-marker { display: none; }
 .more > summary::after {
   content: "";
-  width: 0.55rem;
-  height: 0.55rem;
+  width: 0.5rem;
+  height: 0.5rem;
   border-right: 2px solid var(--accent);
   border-bottom: 2px solid var(--accent);
   transform: rotate(45deg);
-  margin-left: 0.75rem;
   flex-shrink: 0;
 }
-.more[open] > summary {
-  margin-bottom: 0.6rem;
-}
-.more[open] > summary::after {
-  transform: rotate(225deg);
-  margin-top: 0.3rem;
-}
-footer {
-  margin-top: 2.25rem;
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-footer p { margin: 0; }
-@media (prefers-reduced-motion: reduce) {
-  .links a { transition: none; }
-}
-
+.more[open] > summary { margin-bottom: 0.6rem; }
+.more[open] > summary::after { transform: rotate(225deg); margin-top: 0.3rem; }
 .course {
   background: var(--paper);
   border: 1.5px solid var(--accent);
-  border-radius: var(--radius);
+  border-radius: calc(var(--radius) + 4px);
   box-shadow: var(--shadow);
-  padding: 1.15rem 1rem 1rem;
+  padding: 1.2rem 1.05rem 1.05rem;
 }
 .course .kicker {
-  margin: 0 0 0.2rem;
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
+  margin: 0 0 0.25rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);
 }
-.course h2 { margin-bottom: 0.45rem; }
+.course h2 { display: block; font-size: 1.32rem; line-height: 1.25; margin-bottom: 0.45rem; }
+.course h2::after { display: none; }
 .course p { margin: 0 0 0.85rem; }
-.small { color: var(--muted); font-size: 0.85rem; line-height: 1.45; }
+.small { color: var(--muted); font-size: 0.84rem; line-height: 1.45; }
 .course .small a { color: var(--accent); }
 form.signup label { display: block; font-size: 0.95rem; margin: 0 0 0.3rem; }
 form.signup input[type="email"] {
@@ -267,12 +296,11 @@ form.signup input[type="email"] {
   font: inherit;
   padding: 0.75rem 0.8rem;
   margin: 0 0 0.8rem;
-  border: 1px solid #B9AEA0;
+  border: 1px solid var(--field-line);
   border-radius: 10px;
-  background: #fff;
+  background: var(--field);
   color: var(--ink);
 }
-form.signup input[type="email"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 form.signup button {
   width: 100%;
   min-height: 3rem;
@@ -282,18 +310,37 @@ form.signup button {
   border: 0;
   border-radius: 12px;
   background: var(--accent);
-  color: #fff;
+  color: var(--accent-ink);
   cursor: pointer;
 }
-form.signup button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .g-recaptcha { margin: 0 0 0.8rem; min-height: 78px; }
-.section-note { margin: -0.45rem 0 0.8rem; color: var(--muted); font-size: 0.9rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 1.2rem 0 0.2rem; }
+.chips button {
+  font: inherit;
+  font-size: 0.88rem;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+.chips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.filtered .cat h3 { display: none; }
+.filtered .cat:not([hidden]) { margin-top: 0.9rem; }
+footer { margin-top: 2.5rem; text-align: center; color: var(--muted); font-size: 0.84rem; }
+footer p { margin: 0.2rem 0; }
+@media (prefers-reduced-motion: reduce) {
+  .links a { transition: none; }
+  .links a:hover { transform: none; }
+}
   </style>
 </head>
 <body>
   <div class="page">
     <header>
-      <img class="avatar" src="assets/avatar.jpg" width="400" height="400" alt="Portrait of Varna Sri Raman">
+      <img class="avatar" src="assets/avatar.jpg" width="400" height="400" alt="Portrait of Varna Sri Raman" fetchpriority="high">
       <h1>Varna Sri Raman</h1>
       <p class="bio">Development economist (PhD, TISS) and author of The Measurement Trap. I write on Indian policy at PolicyGrounds and build open civic data tools.</p>
       <nav class="socials" aria-label="Social profiles">
@@ -305,6 +352,7 @@ form.signup button:focus-visible { outline: 2px solid var(--ink); outline-offset
       </nav>
     </header>
 
+    <main>
     <section id="course" class="course" aria-labelledby="course-heading">
       <p class="kicker">Free email course</p>
       <h2 id="course-heading">MEL 101: monitoring, evaluation and learning, from the basics</h2>
@@ -326,923 +374,278 @@ form.signup button:focus-visible { outline: 2px solid var(--ink); outline-offset
           <p role="status">Thank you. Please check your inbox for my message and click the link in it to confirm your address. If it has not arrived in ten minutes, check the spam folder.</p>
         </div>
       </div>
-      <script>
-        function ml_webform_success_206179712146343741() {
-          var $ = window.ml_jQuery || window.jQuery;
-          $('.ml-subscribe-form-206179712146343741 .row-success').show();
-          $('.ml-subscribe-form-206179712146343741 .row-form').hide();
-        }
-      </script>
-      <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-      <script src="https://groot.mailerlite.com/js/w/webforms.min.js" type="text/javascript"></script>
-      <script>fetch("https://assets.mailerlite.com/jsonp/2852103/forms/206179712146343741/takel");</script>
     </section>
 
-    <!-- The Latest list, the archive and Today's pick are written by scripts/build.py. Edit data/ instead. -->
+    <!-- The Latest list, the archive and the Projects block are written by scripts/build.py from data/. Do not edit them here. -->
     <section id="latest" aria-labelledby="latest-heading">
       <h2 id="latest-heading">Latest from PolicyGrounds</h2>
-      <ul class="links">
+      <ul class="links essays">
       <!-- build:latest -->
-          <li>
-            <a href="https://www.policygrounds.press/post/2312782/A-Paper-Worth-Stealing-The-NEET-Leak-the-Testing-Agency-and-the-Price-of-a-Government-Medical-Seat" class="featured">
-              <span class="meta">4 Dec 2026</span>
-              <span class="title">A Paper Worth Stealing: The NEET Leak, the Testing Agency and the Price of a Government Medical Seat</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.policygrounds.press/post/2312811/Absent-on-Duty-Census-2027-the-Voter-Rolls-and-the-Price-of-a-Teacher-s-Day">
-              <span class="meta">4 Dec 2026</span>
-              <span class="title">Absent on Duty: Census 2027, the Voter Rolls and the Price of a Teacher's Day</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.policygrounds.press/post/2310259/A-Smaller-Harvest-Sold-Dearer-The-7-9-Per-Cent-Quarter-and-Who-Paid-for-the-Drought">
-              <span class="meta">1 Dec 2026</span>
-              <span class="title">A Smaller Harvest, Sold Dearer: The 7.9 Per Cent Quarter and Who Paid for the Drought</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.policygrounds.press/post/2309081/Counted-as-Towns-Census-2027-and-the-Three-Thousand-Places-India-Runs-as-Villages">
-              <span class="meta">1 Dec 2026</span>
-              <span class="title">Counted as Towns: Census 2027 and the Three Thousand Places India Runs as Villages</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.policygrounds.press/episode/2309984/Pension-Wahi-Ki-Wahi">
-              <span class="meta">1 Dec 2026 · Comic</span>
-              <span class="title">Pension Wahi Ki Wahi</span>
-            </a>
-          </li>
+        <li><a href="https://www.policygrounds.press/post/2312782/A-Paper-Worth-Stealing-The-NEET-Leak-the-Testing-Agency-and-the-Price-of-a-Government-Medical-Seat" class="featured"><span class="meta"><time datetime="2026-12-04">4 Dec 2026</time></span><span class="title">A Paper Worth Stealing: The NEET Leak, the Testing Agency and the Price of a Government Medical Seat</span></a></li>
+        <li><a href="https://www.policygrounds.press/post/2312811/Absent-on-Duty-Census-2027-the-Voter-Rolls-and-the-Price-of-a-Teacher-s-Day"><span class="meta"><time datetime="2026-12-04">4 Dec 2026</time></span><span class="title">Absent on Duty: Census 2027, the Voter Rolls and the Price of a Teacher's Day</span></a></li>
+        <li><a href="https://www.policygrounds.press/post/2310259/A-Smaller-Harvest-Sold-Dearer-The-7-9-Per-Cent-Quarter-and-Who-Paid-for-the-Drought"><span class="meta"><time datetime="2026-12-01">1 Dec 2026</time></span><span class="title">A Smaller Harvest, Sold Dearer: The 7.9 Per Cent Quarter and Who Paid for the Drought</span></a></li>
+        <li><a href="https://www.policygrounds.press/post/2309081/Counted-as-Towns-Census-2027-and-the-Three-Thousand-Places-India-Runs-as-Villages"><span class="meta"><time datetime="2026-12-01">1 Dec 2026</time></span><span class="title">Counted as Towns: Census 2027 and the Three Thousand Places India Runs as Villages</span></a></li>
+        <li><a href="https://www.policygrounds.press/episode/2309984/Pension-Wahi-Ki-Wahi"><span class="meta"><span class="tag">Comic</span> <time datetime="2026-12-01">1 Dec 2026</time></span><span class="title">Pension Wahi Ki Wahi</span></a></li>
       <!-- /build:latest -->
       </ul>
       <!-- build:archive -->
-        <details class="more">
-          <summary>All essays and comics (90 more)</summary>
-          <ul class="links">
-            <li>
-              <a href="https://www.policygrounds.press/post/2307713/Locked-Until-2051-The-New-Delimitation-Bill-and-the-Voters-It-Leaves-Behind">
-                <span class="meta">29 Nov 2026</span>
-                <span class="title">Locked Until 2051: The New Delimitation Bill and the Voters It Leaves Behind</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2306541/Saved-to-Be-Spent-The-New-EPF-Ceiling-and-a-Pension-Frozen-Since-2014">
-                <span class="meta">28 Nov 2026</span>
-                <span class="title">Saved to Be Spent: The New EPF Ceiling and a Pension Frozen Since 2014</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2304911/Held-at-the-Gate-India-s-Fertiliser-Subsidy-and-a-Nutrient-Price-That-Was-Meant-to-Move">
-                <span class="meta">28 Nov 2026</span>
-                <span class="title">Held at the Gate: India's Fertiliser Subsidy and a Nutrient Price That Was Meant to Move</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2304412/Work-on-Allotment-The-New-Rural-Jobs-Law-in-Its-First-Drought">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">Work on Allotment: The New Rural Jobs Law in Its First Drought</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299896/Paid-to-Put-It-Together-The-Mobile-Phone-Scheme-and-the-Price-of-an-Assembly-Job">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">Paid to Put It Together: The Mobile Phone Scheme and the Price of an Assembly Job</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299893/A-Regulator-Without-a-Purse-The-VBSA-Bill-and-Who-Pays-for-India-s-Universities">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">A Regulator Without a Purse: The VBSA Bill and Who Pays for India's Universities</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2304543/The-Working-Parts-Constitution-Day-and-a-Year-of-Procedural-Shortcuts">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">The Working Parts: Constitution Day and a Year of Procedural Shortcuts</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2304546/Relief-by-Death-Certificate-Heatwaves-on-the-Disaster-List-and-the-Price-of-a-Lost-Working-Day">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">Relief by Death Certificate: Heatwaves on the Disaster List and the Price of a Lost Working Day</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299888/Four-Chairs-at-the-Top-The-Supreme-Court-Bill-and-a-Backlog-That-Lives-Below-It">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">Four Chairs at the Top: The Supreme Court Bill and a Backlog That Lives Below It</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299882/A-Smaller-Economy-a-Shorter-Leash-The-New-GDP-Series-the-ISI-Bill-and-Trust-in-Indian-Statistics">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">A Smaller Economy, a Shorter Leash: The New GDP Series, the ISI Bill and Trust in Indian Statistics</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299878/Seats-on-a-Promise-The-Delimitation-Bill-the-Southern-Share-and-What-the-Text-Leaves-Out">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">Seats on a Promise: The Delimitation Bill, the Southern Share and What the Text Leaves Out</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299899/Three-Paise-on-a-Hundred-Rupees-The-Subhash-Chandra-Order-and-Who-Pays-for-a-Promoter-s-Promise">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">Three Paise on a Hundred Rupees: The Subhash Chandra Order and Who Pays for a Promoter's Promise</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299901/A-Ladder-Put-Away-The-NTSE-Lapse-and-Who-Loses-When-Merit-Scholarships-End">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">A Ladder Put Away: The NTSE Lapse and Who Loses When Merit Scholarships End</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299903/The-Same-Two-Hundred-Pensions-PM-KISAN-and-the-Price-of-Never-Indexing">
-                <span class="meta">27 Nov 2026</span>
-                <span class="title">The Same Two Hundred: Pensions, PM-KISAN and the Price of Never Indexing</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299871/Off-the-Roll-Off-the-Ration-How-the-SIR-s-Deletions-Reached-the-Welfare-Lists-of-Bengal-and-Bihar">
-                <span class="meta">25 Nov 2026</span>
-                <span class="title">Off the Roll, Off the Ration: How the SIR's Deletions Reached the Welfare Lists of Bengal and Bihar</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2299907/Water-on-Paper-The-Ken-Betwa-Link-and-the-Arithmetic-of-a-Surplus">
-                <span class="meta">25 Nov 2026</span>
-                <span class="title">Water on Paper: The Ken-Betwa Link and the Arithmetic of a Surplus</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2294381/Vested-without-a-Hearing">
-                <span class="meta">21 Nov 2026</span>
-                <span class="title">Vested without a Hearing</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2294342/The-Floor-Beneath-the-Floor">
-                <span class="meta">21 Nov 2026</span>
-                <span class="title">The Floor Beneath the Floor</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2293517/Recorded-As-Stated">
-                <span class="meta">20 Nov 2026</span>
-                <span class="title">Recorded As Stated</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2293486/Assent-Without-Effect">
-                <span class="meta">20 Nov 2026</span>
-                <span class="title">Assent Without Effect</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2055887/The-Cockroaches-Came-Together">
-                <span class="meta">20 Jul 2026</span>
-                <span class="title">The Cockroaches Came Together</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2055745/Please-Try-Again">
-                <span class="meta">20 Jul 2026</span>
-                <span class="title">Please Try Again</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2027783/The-Epic-Failure-of-the-EPIC">
-                <span class="meta">8 Jul 2026</span>
-                <span class="title">The Epic Failure of the EPIC</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2027555/The-Bill-Comes-Due-Five-States-One-Union-and-the-Arithmetic-of-Welfare-After-2026">
-                <span class="meta">7 Jul 2026</span>
-                <span class="title">The Bill Comes Due: Five States, One Union, and the Arithmetic of Welfare After 2026</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2001221/An-Island-Off-the-Books-The-Development-Accounting-Behind-Great-Nicobar">
-                <span class="meta">25 Jun 2026</span>
-                <span class="title">An Island Off the Books: The Development Accounting Behind Great Nicobar</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2000760/Welfare-Listed-India-s-Social-Stock-Exchange-and-the-Market-in-Welfare">
-                <span class="meta">25 Jun 2026</span>
-                <span class="title">Welfare, Listed: India's Social Stock Exchange and the Market in Welfare</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1960698/The-Dal-Comes-by-Ship-India-s-Pulses-Mission-and-Its-Own-Import-Policy">
-                <span class="meta">8 Jun 2026</span>
-                <span class="title">The Dal Comes by Ship: India's Pulses Mission and Its Own Import Policy</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1955211/The-Cash-and-the-Category-How-the-BJP-s-Eastern-Project-Reconstituted-Welfare-Politics">
-                <span class="meta">6 Jun 2026</span>
-                <span class="title">The Cash and the Category: How the BJP's Eastern Project Reconstituted Welfare Politics</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1941141/The-Bill-After-the-Raid">
-                <span class="meta">31 May 2026</span>
-                <span class="title">The Bill After the Raid</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1939934/The-Screen-That-Could-Not-Read">
-                <span class="meta">30 May 2026</span>
-                <span class="title">The Screen That Could Not Read</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1908216/The-Paper-Travels-First">
-                <span class="meta">17 May 2026</span>
-                <span class="title">The Paper Travels First</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1894594/Eleven-Years-Six-Asks-The-Policy-Ledger-Behind-Modi-s-Austerity-Appeal">
-                <span class="meta">12 May 2026</span>
-                <span class="title">Eleven Years, Six Asks: The Policy Ledger Behind Modi's Austerity Appeal</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1882280/Five-Seats-Short-The-Mamallapuram-Resort-the-Tenth-Schedule-and-the-Mathematics-of-Indian-Defection">
-                <span class="meta">7 May 2026</span>
-                <span class="title">Five Seats Short: The Mamallapuram Resort, the Tenth Schedule, and the Mathematics of Indian Defection</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1882165/The-Road-That-Runs-Back-India-s-Reverse-Structural-Transformation">
-                <span class="meta">7 May 2026</span>
-                <span class="title">The Road That Runs Back: India's Reverse Structural Transformation</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1858964/Reading-the-Centre-s-Books-What-CAG-Report-No-6-of-2026-Tells-Us-About-Union-Finances">
-                <span class="meta">26 Apr 2026</span>
-                <span class="title">Reading the Centre's Books: What CAG Report No. 6 of 2026 Tells Us About Union Finances</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1858822/Counters-Without-Outcomes-The-Chadha-Defection-and-What-India-s-Anti-Defection-Law-Was-Built-to-Permit">
-                <span class="meta">26 Apr 2026</span>
-                <span class="title">Counters Without Outcomes: The Chadha Defection and What India's Anti-Defection Law Was Built to Permit</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1850891/What-India-Promised-the-Planet">
-                <span class="meta">22 Apr 2026</span>
-                <span class="title">What India Promised the Planet</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1844722/Women-Delimitation-and-the-Design-of-Representation-Deferred">
-                <span class="meta">20 Apr 2026</span>
-                <span class="title">Women, Delimitation, and the Design of Representation Deferred</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1831892/The-Economist-Outside-the-Granary-and-the-Court">
-                <span class="meta">14 Apr 2026</span>
-                <span class="title">The Economist Outside the Granary and the Court</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1823103/Census-2027-and-the-Politics-of-Not-Knowing">
-                <span class="meta">10 Apr 2026</span>
-                <span class="title">Census 2027 and the Politics of Not Knowing</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1822749/The-Advisory-Is-Now-Law-India-s-New-IT-Rules-and-the-New-Information-Control">
-                <span class="meta">9 Apr 2026</span>
-                <span class="title">The Advisory Is Now Law: India's New IT Rules and the New Information Control</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1817759/What-Ails-India-s-Health-Insurance-Without-a-System">
-                <span class="meta">7 Apr 2026</span>
-                <span class="title">What Ails India's Health: Insurance Without a System</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1813820/Tamil-Nadu-s-Welfare-Gamble-The-Thousand-Rupees-and-What-It-Cannot-Buy">
-                <span class="meta">5 Apr 2026</span>
-                <span class="title">Tamil Nadu's Welfare Gamble: The Thousand Rupees and What It Cannot Buy</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1794622/The-Unaccountable-State">
-                <span class="meta">27 Mar 2026</span>
-                <span class="title">The Unaccountable State</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1788999/The-Constitution-Cannot-Tell-Caste-to-Leave-When-Faith-Does-Not">
-                <span class="meta">25 Mar 2026</span>
-                <span class="title">The Constitution Cannot Tell Caste to Leave, When Faith Does Not</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1781223/India-Has-Never-Measured-Its-Own-Inequality-That-Is-Not-an-Accident">
-                <span class="meta">21 Mar 2026</span>
-                <span class="title">India Has Never Measured Its Own Inequality. That Is Not an Accident.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1780735/The-Budget-That-Parliament-Voted-On-Has-Already-Expired">
-                <span class="meta">20 Mar 2026</span>
-                <span class="title">The Budget That Parliament Voted On Has Already Expired</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1776713/Define-and-Rule-What-Zohran-Mamdani-s-Capitulations-Reveal-About-the-Price-of-Power">
-                <span class="meta">19 Mar 2026</span>
-                <span class="title">Define and Rule: What Zohran Mamdani's Capitulations Reveal About the Price of Power</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1776428/The-Price-of-Someone-Else-s-War-What-the-US-Israeli-Bombing-of-Iran-Costs-India-and-the-World">
-                <span class="meta">19 Mar 2026</span>
-                <span class="title">The Price of Someone Else's War: What the US-Israeli Bombing of Iran Costs India and the World</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1776085/The-Last-Dam-Has-Broken-BJP-s-Rajya-Sabha-Majority-and-the-Legislative-Flood-That-Follows">
-                <span class="meta">18 Mar 2026</span>
-                <span class="title">The Last Dam Has Broken: BJP's Rajya Sabha Majority and the Legislative Flood That Follows</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1678796/The-India-US-Trade-Deal-A-Framework-of-Asymmetries">
-                <span class="meta">5 Feb 2026</span>
-                <span class="title">The India-US Trade Deal: A Framework of Asymmetries</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1678649/The-Modi-Epstein-Files-When-Private-Wealth-Intermediates-State-Policy">
-                <span class="meta">5 Feb 2026</span>
-                <span class="title">The Modi Epstein Files: When Private Wealth Intermediates State Policy</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1677586/The-Orange-Economy-Delusion-Training-Workers-for-Other-Nations-Creative-Empires">
-                <span class="meta">4 Feb 2026</span>
-                <span class="title">The Orange Economy Delusion: Training Workers for Other Nations' Creative Empires</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1676262/Skill-India-or-Scam-India-How-Rs14450-Crore-Vanished-Into-Ghost-Trainees-and-Paper-Centers">
-                <span class="meta">4 Feb 2026</span>
-                <span class="title">Skill India or Scam India: How ₹14,450 Crore Vanished Into Ghost Trainees and Paper Centers</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1664849/Budget-2026-27-The-Numbers-Behind-the-Noise">
-                <span class="meta">1 Feb 2026</span>
-                <span class="title">Budget 2026-27: The Numbers Behind the Noise</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1664327/Imperial-Economics-Returns-The-Rules-Based-Order-Dies-in-Caracas-Copenhagen-and-Havana">
-                <span class="meta">1 Feb 2026</span>
-                <span class="title">Imperial Economics Returns: The Rules-Based Order Dies in Caracas, Copenhagen, and Havana</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1663021/India-s-AI-Deficit-The-World-s-Largest-Engineering-Pipeline-Produces-Workers-Not-Innovators">
-                <span class="meta">1 Feb 2026</span>
-                <span class="title">India's AI Deficit: The World's Largest Engineering Pipeline Produces Workers, Not Innovators</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1662373/The-UGC-Equity-Rules-How-Student-Suicides-Became-a-BJP-Political-Crisis">
-                <span class="meta">1 Feb 2026</span>
-                <span class="title">The UGC Equity Rules: How Student Suicides Became a BJP Political Crisis</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1661828/The-Rs-41700-Crore-Question-When-Budget-Allocations-Have-No-Names">
-                <span class="meta">1 Feb 2026</span>
-                <span class="title">The Rs 41,700 Crore Question: When Budget Allocations Have No Names</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1661464/Our-Money-Our-Accounts-How-India-s-Transparency-Revolution-Is-Being-Strangled-in-Three-Acts">
-                <span class="meta">1 Feb 2026</span>
-                <span class="title">Our Money, Our Accounts: How India's Transparency Revolution Is Being Strangled in Three Acts</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1661270/When-the-State-Admits-It-s-Coming-for-You-Himanta-Biswa-Sarma-and-the-Weaponisation-of-Voter-Rolls">
-                <span class="meta">31 Jan 2026</span>
-                <span class="title">When the State Admits It's Coming for You: Himanta Biswa Sarma and the Weaponisation of Voter Rolls</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1654782/The-Tale-of-Two-Economies-Reading-the-Economic-Survey-Against-Ground-Reality">
-                <span class="meta">29 Jan 2026</span>
-                <span class="title">The Tale of Two Economies: Reading the Economic Survey Against Ground Reality</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1649474/When-the-IMF-Speaks-in-Rupees-The-Economic-Case-Against-India-s-Poisoned-Air">
-                <span class="meta">28 Jan 2026</span>
-                <span class="title">When the IMF Speaks in Rupees: The Economic Case Against India's Poisoned Air</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1649398/Budgets-The-Arithmetic-of-Fiscal-Centralisation">
-                <span class="meta">28 Jan 2026</span>
-                <span class="title">Budgets: The Arithmetic of Fiscal Centralisation</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1649348/The-Fine-Print-of-the-Mother-of-All-Deals-What-India-Conceded-in-the-EU-India-FTA">
-                <span class="meta">28 Jan 2026</span>
-                <span class="title">The Fine Print of the 'Mother of All Deals': What India Conceded in the EU-India FTA</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1638413/What-Maketh-a-Republic-India-at-77">
-                <span class="meta">26 Jan 2026</span>
-                <span class="title">What Maketh a Republic? India at 77</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1590233/Stock-and-Flow-Why-India-s-Welfare-State-Cannot-Touch-Wealth">
-                <span class="meta">14 Jan 2026</span>
-                <span class="title">Stock and Flow: Why India's Welfare State Cannot Touch Wealth</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1579534/The-Cleanest-City-That-Killed-Its-Residents-Dashboard-Governance-and-the-Bodies-Beneath">
-                <span class="meta">10 Jan 2026</span>
-                <span class="title">The Cleanest City That Killed Its Residents: Dashboard Governance and the Bodies Beneath</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1578869/The-Education-They-re-Building-VBSA-Bill-and-the-Manufactured-Crisis-in-Indian-Learning">
-                <span class="meta">10 Jan 2026</span>
-                <span class="title">The Education They're Building: VBSA Bill and the Manufactured Crisis in Indian Learning</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1567370/The-Silence-of-the-Vishwaguru-India-s-Muted-Response-to-Trump-s-Venezuela-Invasion">
-                <span class="meta">7 Jan 2026</span>
-                <span class="title">The Silence of the "Vishwaguru": India's Muted Response to Trump's Venezuela Invasion</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1567252/The-Law-That-Eats-Due-Process-How-UAPA-Became-India-s-Preferred-Tool-for-Preventive-Detention">
-                <span class="meta">7 Jan 2026</span>
-                <span class="title">The Law That Eats Due Process: How UAPA Became India's Preferred Tool for Preventive Detention</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1567075/The-Genocide-That-Wasn-t-How-Indian-Media-Manufactured-a-Bangladesh-Crisis">
-                <span class="meta">7 Jan 2026</span>
-                <span class="title">The Genocide That Wasn't: How Indian Media Manufactured a Bangladesh Crisis</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1529930/MSME-Sector-Under-Siege-A-Decade-of-BJP-s-Destruction">
-                <span class="meta">27 Dec 2025</span>
-                <span class="title">MSME Sector Under Siege: A Decade of BJP's Destruction</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1529771/The-Economist-Who-Understood-Manmohan-Singh-One-Year-On">
-                <span class="meta">26 Dec 2025</span>
-                <span class="title">The Economist Who Understood: Manmohan Singh, One Year On</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1526580/The-Aravallis-Are-Dying-How-India-s-Oldest-Mountains-Became-a-Definitional-Casualty">
-                <span class="meta">25 Dec 2025</span>
-                <span class="title">The Aravallis Are Dying: How India's Oldest Mountains Became a Definitional Casualty</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1500746/The-Cruel-Irony-of-SHANTI-A-Reckoning-with-India-s-Nuclear-Peace">
-                <span class="meta">18 Dec 2025</span>
-                <span class="title">The Cruel Irony of SHANTI: A Reckoning with India's Nuclear Peace</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1498396/One-Nation-Unequal-Returns-How-the-Centre-Learned-to-Keep-the-Money">
-                <span class="meta">17 Dec 2025</span>
-                <span class="title">One Nation, Unequal Returns: How the Centre Learned to Keep the Money</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1495682/The-Falling-Rupee-Currency-Sovereignty-and-the-Price-of-Dependence">
-                <span class="meta">16 Dec 2025</span>
-                <span class="title">The Falling Rupee: Currency, Sovereignty, and the Price of Dependence</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1493133/Rs96-72-Who-Gets-the-Discount-When-Crude-Falls">
-                <span class="meta">16 Dec 2025</span>
-                <span class="title">₹96.72: Who Gets the Discount When Crude Falls?</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1491455/In-the-Name-of-RAM-How-India-Just-Dismantled-Its-Rural-Safety-Net">
-                <span class="meta">15 Dec 2025</span>
-                <span class="title">In the Name of RAM: How India Just Dismantled Its Rural Safety Net</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1491161/The-Great-Indian-Migration-Wave-150-Years-of-Invisible-Citizens">
-                <span class="meta">15 Dec 2025</span>
-                <span class="title">The Great Indian Migration Wave: 150 Years of Invisible Citizens</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1482935/The-Development-State-That-Showed-Up">
-                <span class="meta">12 Dec 2025</span>
-                <span class="title">The Development State That Showed Up</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1482740/The-Gas-Chamber-We-Call-Home">
-                <span class="meta">12 Dec 2025</span>
-                <span class="title">The Gas Chamber We Call Home</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1482374/The-Jobless-Recovery-Nobody-Wants-to-Explain">
-                <span class="meta">12 Dec 2025</span>
-                <span class="title">The Jobless Recovery Nobody Wants to Explain</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/10662/Data-Obfuscation-as-Modi-Operandi">
-                <span class="meta">3 Aug 2021</span>
-                <span class="title">Data Obfuscation as Modi Operandi</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/2082/The-Costs-of-Poor-Policy-Design">
-                <span class="meta">4 Nov 2020</span>
-                <span class="title">The Costs of Poor Policy Design</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1924/Safety-Nets-As-If-People-Matter">
-                <span class="meta">20 Oct 2020</span>
-                <span class="title">Safety Nets, As If People Matter</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1866/Meet-Mr-Stagflation">
-                <span class="meta">15 Oct 2020</span>
-                <span class="title">Meet Mr. Stagflation</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1799/The-Hats-Our-Kids-Should-Never-Wear">
-                <span class="meta">11 Oct 2020</span>
-                <span class="title">The Hats Our Kids Should Never Wear</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.policygrounds.press/post/1796/The-Unemployment-Problem-Nobody-Wants-To-Talk-About">
-                <span class="meta">9 Oct 2020</span>
-                <span class="title">The Unemployment Problem Nobody Wants To Talk About</span>
-              </a>
-            </li>
-          </ul>
-        </details>
-      <!-- /build:archive -->
-    </section>
-
-    <section id="pick" aria-labelledby="pick-heading">
-      <h2 id="pick-heading">Today&#x27;s pick</h2>
-      <p class="section-note">One of my projects, a different one each day.</p>
-      <ul class="links">
-      <!-- build:spotlight -->
-          <li>
-            <a href="https://democracybydesign.in/">
-              <span class="title">Democracy by Design</span>
-              <span class="meta">A crowdsourced visual archive of the posters, placards and photography made by people in public movements.</span>
-            </a>
-          </li>
-      <!-- /build:spotlight -->
-      </ul>
-    </section>
-
-    <section id="civic-tech" aria-labelledby="civic-tech-heading">
-      <h2 id="civic-tech-heading">Civic tech</h2>
-      <ul class="links">
-          <li>
-            <a href="https://delimit.in/">
-              <span class="title">House of the People</span>
-              <span class="meta">A public education site on how the Lok Sabha&#x27;s 543 seats are shared among the states, and what the bills before Parliament would change.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://offtheroll.in/">
-              <span class="title">Off the Roll</span>
-              <span class="meta">Counts the names left off and deleted from India&#x27;s electoral rolls in the Special Intensive Revision of 2025 and 2026, from tables published by the Election Commission and the states&#x27; Chief Electoral Officers.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.janvayu.in/">
-              <span class="title">JanVayu</span>
-              <span class="meta">A citizen-led national archive of India&#x27;s air quality crisis.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.whogavetheorder.in/">
-              <span class="title">Who Gave the Order</span>
-              <span class="meta">A citizen-led public record of when state power is used against citizens, with a source behind every claim.</span>
-            </a>
-          </li>
-      </ul>
       <details class="more">
-        <summary>More civic tech (8)</summary>
-        <ul class="links">
-            <li>
-              <a href="https://www.womenonrecord.net/">
-                <span class="title">Women on Record</span>
-                <span class="meta">Crimes against women in India, as police and courts recorded them, 2014 to 2024, from the National Crime Records Bureau, with a free dataset.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://democracybydesign.in/">
-                <span class="title">Democracy by Design</span>
-                <span class="meta">A crowdsourced visual archive of the posters, placards and photography made by people in public movements.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://policydhara.impactmojo.in/">
-                <span class="title">PolicyDhara</span>
-                <span class="meta">An auto-updating tracker of Indian development policy across more than twenty sectors.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://industrygroups.impactmojo.in/">
-                <span class="title">Adani and Ambani tracker</span>
-                <span class="meta">An open geographic database of 386 major Adani and Ambani infrastructure projects from 1999 to 2026, searchable and filterable, with a project map and a government-support classification.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://sdgtracker.impactmojo.in/">
-                <span class="title">SDG tracker</span>
-                <span class="meta">India&#x27;s progress on all 17 UN Sustainable Development Goals, with scores, trends, radar charts and category breakdowns.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://climatetrace.impactmojo.in/">
-                <span class="title">Climate TRACE India</span>
-                <span class="meta">Satellite-verified greenhouse-gas emissions for India from Climate TRACE, tracked facility by facility across power, manufacturing, transport, fossil fuels, agriculture and waste.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://devindicators.impactmojo.in/">
-                <span class="title">India Development Indicators</span>
-                <span class="meta">An interactive dashboard of India&#x27;s economic, health, education, infrastructure and environmental indicators, with live figures from the World Bank Open Data API.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://varnasr.github.io/Hyderabad-Electoral-Analysis/">
-                <span class="title">Hyderabad Electoral Analysis</span>
-                <span class="meta">Party vote shares across five old-city Hyderabad assembly seats over six elections from 1999 to 2023, from Election Commission data, with a Census 2011 look at household conditions.</span>
-              </a>
-            </li>
+        <summary>All essays and comics <span class="count">90 more</span></summary>
+        <ul class="links essays">
+          <li><a href="https://www.policygrounds.press/post/2307713/Locked-Until-2051-The-New-Delimitation-Bill-and-the-Voters-It-Leaves-Behind"><span class="meta"><time datetime="2026-11-29">29 Nov 2026</time></span><span class="title">Locked Until 2051: The New Delimitation Bill and the Voters It Leaves Behind</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2306541/Saved-to-Be-Spent-The-New-EPF-Ceiling-and-a-Pension-Frozen-Since-2014"><span class="meta"><time datetime="2026-11-28">28 Nov 2026</time></span><span class="title">Saved to Be Spent: The New EPF Ceiling and a Pension Frozen Since 2014</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2304911/Held-at-the-Gate-India-s-Fertiliser-Subsidy-and-a-Nutrient-Price-That-Was-Meant-to-Move"><span class="meta"><time datetime="2026-11-28">28 Nov 2026</time></span><span class="title">Held at the Gate: India's Fertiliser Subsidy and a Nutrient Price That Was Meant to Move</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2304412/Work-on-Allotment-The-New-Rural-Jobs-Law-in-Its-First-Drought"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">Work on Allotment: The New Rural Jobs Law in Its First Drought</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299896/Paid-to-Put-It-Together-The-Mobile-Phone-Scheme-and-the-Price-of-an-Assembly-Job"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">Paid to Put It Together: The Mobile Phone Scheme and the Price of an Assembly Job</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299893/A-Regulator-Without-a-Purse-The-VBSA-Bill-and-Who-Pays-for-India-s-Universities"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">A Regulator Without a Purse: The VBSA Bill and Who Pays for India's Universities</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2304543/The-Working-Parts-Constitution-Day-and-a-Year-of-Procedural-Shortcuts"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">The Working Parts: Constitution Day and a Year of Procedural Shortcuts</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2304546/Relief-by-Death-Certificate-Heatwaves-on-the-Disaster-List-and-the-Price-of-a-Lost-Working-Day"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">Relief by Death Certificate: Heatwaves on the Disaster List and the Price of a Lost Working Day</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299888/Four-Chairs-at-the-Top-The-Supreme-Court-Bill-and-a-Backlog-That-Lives-Below-It"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">Four Chairs at the Top: The Supreme Court Bill and a Backlog That Lives Below It</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299882/A-Smaller-Economy-a-Shorter-Leash-The-New-GDP-Series-the-ISI-Bill-and-Trust-in-Indian-Statistics"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">A Smaller Economy, a Shorter Leash: The New GDP Series, the ISI Bill and Trust in Indian Statistics</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299878/Seats-on-a-Promise-The-Delimitation-Bill-the-Southern-Share-and-What-the-Text-Leaves-Out"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">Seats on a Promise: The Delimitation Bill, the Southern Share and What the Text Leaves Out</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299899/Three-Paise-on-a-Hundred-Rupees-The-Subhash-Chandra-Order-and-Who-Pays-for-a-Promoter-s-Promise"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">Three Paise on a Hundred Rupees: The Subhash Chandra Order and Who Pays for a Promoter's Promise</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299901/A-Ladder-Put-Away-The-NTSE-Lapse-and-Who-Loses-When-Merit-Scholarships-End"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">A Ladder Put Away: The NTSE Lapse and Who Loses When Merit Scholarships End</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299903/The-Same-Two-Hundred-Pensions-PM-KISAN-and-the-Price-of-Never-Indexing"><span class="meta"><time datetime="2026-11-27">27 Nov 2026</time></span><span class="title">The Same Two Hundred: Pensions, PM-KISAN and the Price of Never Indexing</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299871/Off-the-Roll-Off-the-Ration-How-the-SIR-s-Deletions-Reached-the-Welfare-Lists-of-Bengal-and-Bihar"><span class="meta"><time datetime="2026-11-25">25 Nov 2026</time></span><span class="title">Off the Roll, Off the Ration: How the SIR's Deletions Reached the Welfare Lists of Bengal and Bihar</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2299907/Water-on-Paper-The-Ken-Betwa-Link-and-the-Arithmetic-of-a-Surplus"><span class="meta"><time datetime="2026-11-25">25 Nov 2026</time></span><span class="title">Water on Paper: The Ken-Betwa Link and the Arithmetic of a Surplus</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2294381/Vested-without-a-Hearing"><span class="meta"><time datetime="2026-11-21">21 Nov 2026</time></span><span class="title">Vested without a Hearing</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2294342/The-Floor-Beneath-the-Floor"><span class="meta"><time datetime="2026-11-21">21 Nov 2026</time></span><span class="title">The Floor Beneath the Floor</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2293517/Recorded-As-Stated"><span class="meta"><time datetime="2026-11-20">20 Nov 2026</time></span><span class="title">Recorded As Stated</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2293486/Assent-Without-Effect"><span class="meta"><time datetime="2026-11-20">20 Nov 2026</time></span><span class="title">Assent Without Effect</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2055887/The-Cockroaches-Came-Together"><span class="meta"><time datetime="2026-07-20">20 Jul 2026</time></span><span class="title">The Cockroaches Came Together</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2055745/Please-Try-Again"><span class="meta"><time datetime="2026-07-20">20 Jul 2026</time></span><span class="title">Please Try Again</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2027783/The-Epic-Failure-of-the-EPIC"><span class="meta"><time datetime="2026-07-08">8 Jul 2026</time></span><span class="title">The Epic Failure of the EPIC</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2027555/The-Bill-Comes-Due-Five-States-One-Union-and-the-Arithmetic-of-Welfare-After-2026"><span class="meta"><time datetime="2026-07-07">7 Jul 2026</time></span><span class="title">The Bill Comes Due: Five States, One Union, and the Arithmetic of Welfare After 2026</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2001221/An-Island-Off-the-Books-The-Development-Accounting-Behind-Great-Nicobar"><span class="meta"><time datetime="2026-06-25">25 Jun 2026</time></span><span class="title">An Island Off the Books: The Development Accounting Behind Great Nicobar</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2000760/Welfare-Listed-India-s-Social-Stock-Exchange-and-the-Market-in-Welfare"><span class="meta"><time datetime="2026-06-25">25 Jun 2026</time></span><span class="title">Welfare, Listed: India's Social Stock Exchange and the Market in Welfare</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1960698/The-Dal-Comes-by-Ship-India-s-Pulses-Mission-and-Its-Own-Import-Policy"><span class="meta"><time datetime="2026-06-08">8 Jun 2026</time></span><span class="title">The Dal Comes by Ship: India's Pulses Mission and Its Own Import Policy</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1955211/The-Cash-and-the-Category-How-the-BJP-s-Eastern-Project-Reconstituted-Welfare-Politics"><span class="meta"><time datetime="2026-06-06">6 Jun 2026</time></span><span class="title">The Cash and the Category: How the BJP's Eastern Project Reconstituted Welfare Politics</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1941141/The-Bill-After-the-Raid"><span class="meta"><time datetime="2026-05-31">31 May 2026</time></span><span class="title">The Bill After the Raid</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1939934/The-Screen-That-Could-Not-Read"><span class="meta"><time datetime="2026-05-30">30 May 2026</time></span><span class="title">The Screen That Could Not Read</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1908216/The-Paper-Travels-First"><span class="meta"><time datetime="2026-05-17">17 May 2026</time></span><span class="title">The Paper Travels First</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1894594/Eleven-Years-Six-Asks-The-Policy-Ledger-Behind-Modi-s-Austerity-Appeal"><span class="meta"><time datetime="2026-05-12">12 May 2026</time></span><span class="title">Eleven Years, Six Asks: The Policy Ledger Behind Modi's Austerity Appeal</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1882280/Five-Seats-Short-The-Mamallapuram-Resort-the-Tenth-Schedule-and-the-Mathematics-of-Indian-Defection"><span class="meta"><time datetime="2026-05-07">7 May 2026</time></span><span class="title">Five Seats Short: The Mamallapuram Resort, the Tenth Schedule, and the Mathematics of Indian Defection</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1882165/The-Road-That-Runs-Back-India-s-Reverse-Structural-Transformation"><span class="meta"><time datetime="2026-05-07">7 May 2026</time></span><span class="title">The Road That Runs Back: India's Reverse Structural Transformation</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1858964/Reading-the-Centre-s-Books-What-CAG-Report-No-6-of-2026-Tells-Us-About-Union-Finances"><span class="meta"><time datetime="2026-04-26">26 Apr 2026</time></span><span class="title">Reading the Centre's Books: What CAG Report No. 6 of 2026 Tells Us About Union Finances</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1858822/Counters-Without-Outcomes-The-Chadha-Defection-and-What-India-s-Anti-Defection-Law-Was-Built-to-Permit"><span class="meta"><time datetime="2026-04-26">26 Apr 2026</time></span><span class="title">Counters Without Outcomes: The Chadha Defection and What India's Anti-Defection Law Was Built to Permit</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1850891/What-India-Promised-the-Planet"><span class="meta"><time datetime="2026-04-22">22 Apr 2026</time></span><span class="title">What India Promised the Planet</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1844722/Women-Delimitation-and-the-Design-of-Representation-Deferred"><span class="meta"><time datetime="2026-04-20">20 Apr 2026</time></span><span class="title">Women, Delimitation, and the Design of Representation Deferred</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1831892/The-Economist-Outside-the-Granary-and-the-Court"><span class="meta"><time datetime="2026-04-14">14 Apr 2026</time></span><span class="title">The Economist Outside the Granary and the Court</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1823103/Census-2027-and-the-Politics-of-Not-Knowing"><span class="meta"><time datetime="2026-04-10">10 Apr 2026</time></span><span class="title">Census 2027 and the Politics of Not Knowing</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1822749/The-Advisory-Is-Now-Law-India-s-New-IT-Rules-and-the-New-Information-Control"><span class="meta"><time datetime="2026-04-09">9 Apr 2026</time></span><span class="title">The Advisory Is Now Law: India's New IT Rules and the New Information Control</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1817759/What-Ails-India-s-Health-Insurance-Without-a-System"><span class="meta"><time datetime="2026-04-07">7 Apr 2026</time></span><span class="title">What Ails India's Health: Insurance Without a System</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1813820/Tamil-Nadu-s-Welfare-Gamble-The-Thousand-Rupees-and-What-It-Cannot-Buy"><span class="meta"><time datetime="2026-04-05">5 Apr 2026</time></span><span class="title">Tamil Nadu's Welfare Gamble: The Thousand Rupees and What It Cannot Buy</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1794622/The-Unaccountable-State"><span class="meta"><time datetime="2026-03-27">27 Mar 2026</time></span><span class="title">The Unaccountable State</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1788999/The-Constitution-Cannot-Tell-Caste-to-Leave-When-Faith-Does-Not"><span class="meta"><time datetime="2026-03-25">25 Mar 2026</time></span><span class="title">The Constitution Cannot Tell Caste to Leave, When Faith Does Not</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1781223/India-Has-Never-Measured-Its-Own-Inequality-That-Is-Not-an-Accident"><span class="meta"><time datetime="2026-03-21">21 Mar 2026</time></span><span class="title">India Has Never Measured Its Own Inequality. That Is Not an Accident.</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1780735/The-Budget-That-Parliament-Voted-On-Has-Already-Expired"><span class="meta"><time datetime="2026-03-20">20 Mar 2026</time></span><span class="title">The Budget That Parliament Voted On Has Already Expired</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1776713/Define-and-Rule-What-Zohran-Mamdani-s-Capitulations-Reveal-About-the-Price-of-Power"><span class="meta"><time datetime="2026-03-19">19 Mar 2026</time></span><span class="title">Define and Rule: What Zohran Mamdani's Capitulations Reveal About the Price of Power</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1776428/The-Price-of-Someone-Else-s-War-What-the-US-Israeli-Bombing-of-Iran-Costs-India-and-the-World"><span class="meta"><time datetime="2026-03-19">19 Mar 2026</time></span><span class="title">The Price of Someone Else's War: What the US-Israeli Bombing of Iran Costs India and the World</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1776085/The-Last-Dam-Has-Broken-BJP-s-Rajya-Sabha-Majority-and-the-Legislative-Flood-That-Follows"><span class="meta"><time datetime="2026-03-18">18 Mar 2026</time></span><span class="title">The Last Dam Has Broken: BJP's Rajya Sabha Majority and the Legislative Flood That Follows</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1678796/The-India-US-Trade-Deal-A-Framework-of-Asymmetries"><span class="meta"><time datetime="2026-02-05">5 Feb 2026</time></span><span class="title">The India-US Trade Deal: A Framework of Asymmetries</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1678649/The-Modi-Epstein-Files-When-Private-Wealth-Intermediates-State-Policy"><span class="meta"><time datetime="2026-02-05">5 Feb 2026</time></span><span class="title">The Modi Epstein Files: When Private Wealth Intermediates State Policy</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1677586/The-Orange-Economy-Delusion-Training-Workers-for-Other-Nations-Creative-Empires"><span class="meta"><time datetime="2026-02-04">4 Feb 2026</time></span><span class="title">The Orange Economy Delusion: Training Workers for Other Nations' Creative Empires</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1676262/Skill-India-or-Scam-India-How-Rs14450-Crore-Vanished-Into-Ghost-Trainees-and-Paper-Centers"><span class="meta"><time datetime="2026-02-04">4 Feb 2026</time></span><span class="title">Skill India or Scam India: How ₹14,450 Crore Vanished Into Ghost Trainees and Paper Centers</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1664849/Budget-2026-27-The-Numbers-Behind-the-Noise"><span class="meta"><time datetime="2026-02-01">1 Feb 2026</time></span><span class="title">Budget 2026-27: The Numbers Behind the Noise</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1664327/Imperial-Economics-Returns-The-Rules-Based-Order-Dies-in-Caracas-Copenhagen-and-Havana"><span class="meta"><time datetime="2026-02-01">1 Feb 2026</time></span><span class="title">Imperial Economics Returns: The Rules-Based Order Dies in Caracas, Copenhagen, and Havana</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1663021/India-s-AI-Deficit-The-World-s-Largest-Engineering-Pipeline-Produces-Workers-Not-Innovators"><span class="meta"><time datetime="2026-02-01">1 Feb 2026</time></span><span class="title">India's AI Deficit: The World's Largest Engineering Pipeline Produces Workers, Not Innovators</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1662373/The-UGC-Equity-Rules-How-Student-Suicides-Became-a-BJP-Political-Crisis"><span class="meta"><time datetime="2026-02-01">1 Feb 2026</time></span><span class="title">The UGC Equity Rules: How Student Suicides Became a BJP Political Crisis</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1661828/The-Rs-41700-Crore-Question-When-Budget-Allocations-Have-No-Names"><span class="meta"><time datetime="2026-02-01">1 Feb 2026</time></span><span class="title">The Rs 41,700 Crore Question: When Budget Allocations Have No Names</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1661464/Our-Money-Our-Accounts-How-India-s-Transparency-Revolution-Is-Being-Strangled-in-Three-Acts"><span class="meta"><time datetime="2026-02-01">1 Feb 2026</time></span><span class="title">Our Money, Our Accounts: How India's Transparency Revolution Is Being Strangled in Three Acts</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1661270/When-the-State-Admits-It-s-Coming-for-You-Himanta-Biswa-Sarma-and-the-Weaponisation-of-Voter-Rolls"><span class="meta"><time datetime="2026-01-31">31 Jan 2026</time></span><span class="title">When the State Admits It's Coming for You: Himanta Biswa Sarma and the Weaponisation of Voter Rolls</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1654782/The-Tale-of-Two-Economies-Reading-the-Economic-Survey-Against-Ground-Reality"><span class="meta"><time datetime="2026-01-29">29 Jan 2026</time></span><span class="title">The Tale of Two Economies: Reading the Economic Survey Against Ground Reality</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1649474/When-the-IMF-Speaks-in-Rupees-The-Economic-Case-Against-India-s-Poisoned-Air"><span class="meta"><time datetime="2026-01-28">28 Jan 2026</time></span><span class="title">When the IMF Speaks in Rupees: The Economic Case Against India's Poisoned Air</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1649398/Budgets-The-Arithmetic-of-Fiscal-Centralisation"><span class="meta"><time datetime="2026-01-28">28 Jan 2026</time></span><span class="title">Budgets: The Arithmetic of Fiscal Centralisation</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1649348/The-Fine-Print-of-the-Mother-of-All-Deals-What-India-Conceded-in-the-EU-India-FTA"><span class="meta"><time datetime="2026-01-28">28 Jan 2026</time></span><span class="title">The Fine Print of the 'Mother of All Deals': What India Conceded in the EU-India FTA</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1638413/What-Maketh-a-Republic-India-at-77"><span class="meta"><time datetime="2026-01-26">26 Jan 2026</time></span><span class="title">What Maketh a Republic? India at 77</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1590233/Stock-and-Flow-Why-India-s-Welfare-State-Cannot-Touch-Wealth"><span class="meta"><time datetime="2026-01-14">14 Jan 2026</time></span><span class="title">Stock and Flow: Why India's Welfare State Cannot Touch Wealth</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1579534/The-Cleanest-City-That-Killed-Its-Residents-Dashboard-Governance-and-the-Bodies-Beneath"><span class="meta"><time datetime="2026-01-10">10 Jan 2026</time></span><span class="title">The Cleanest City That Killed Its Residents: Dashboard Governance and the Bodies Beneath</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1578869/The-Education-They-re-Building-VBSA-Bill-and-the-Manufactured-Crisis-in-Indian-Learning"><span class="meta"><time datetime="2026-01-10">10 Jan 2026</time></span><span class="title">The Education They're Building: VBSA Bill and the Manufactured Crisis in Indian Learning</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1567370/The-Silence-of-the-Vishwaguru-India-s-Muted-Response-to-Trump-s-Venezuela-Invasion"><span class="meta"><time datetime="2026-01-07">7 Jan 2026</time></span><span class="title">The Silence of the "Vishwaguru": India's Muted Response to Trump's Venezuela Invasion</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1567252/The-Law-That-Eats-Due-Process-How-UAPA-Became-India-s-Preferred-Tool-for-Preventive-Detention"><span class="meta"><time datetime="2026-01-07">7 Jan 2026</time></span><span class="title">The Law That Eats Due Process: How UAPA Became India's Preferred Tool for Preventive Detention</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1567075/The-Genocide-That-Wasn-t-How-Indian-Media-Manufactured-a-Bangladesh-Crisis"><span class="meta"><time datetime="2026-01-07">7 Jan 2026</time></span><span class="title">The Genocide That Wasn't: How Indian Media Manufactured a Bangladesh Crisis</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1529930/MSME-Sector-Under-Siege-A-Decade-of-BJP-s-Destruction"><span class="meta"><time datetime="2025-12-27">27 Dec 2025</time></span><span class="title">MSME Sector Under Siege: A Decade of BJP's Destruction</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1529771/The-Economist-Who-Understood-Manmohan-Singh-One-Year-On"><span class="meta"><time datetime="2025-12-26">26 Dec 2025</time></span><span class="title">The Economist Who Understood: Manmohan Singh, One Year On</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1526580/The-Aravallis-Are-Dying-How-India-s-Oldest-Mountains-Became-a-Definitional-Casualty"><span class="meta"><time datetime="2025-12-25">25 Dec 2025</time></span><span class="title">The Aravallis Are Dying: How India's Oldest Mountains Became a Definitional Casualty</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1500746/The-Cruel-Irony-of-SHANTI-A-Reckoning-with-India-s-Nuclear-Peace"><span class="meta"><time datetime="2025-12-18">18 Dec 2025</time></span><span class="title">The Cruel Irony of SHANTI: A Reckoning with India's Nuclear Peace</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1498396/One-Nation-Unequal-Returns-How-the-Centre-Learned-to-Keep-the-Money"><span class="meta"><time datetime="2025-12-17">17 Dec 2025</time></span><span class="title">One Nation, Unequal Returns: How the Centre Learned to Keep the Money</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1495682/The-Falling-Rupee-Currency-Sovereignty-and-the-Price-of-Dependence"><span class="meta"><time datetime="2025-12-16">16 Dec 2025</time></span><span class="title">The Falling Rupee: Currency, Sovereignty, and the Price of Dependence</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1493133/Rs96-72-Who-Gets-the-Discount-When-Crude-Falls"><span class="meta"><time datetime="2025-12-16">16 Dec 2025</time></span><span class="title">₹96.72: Who Gets the Discount When Crude Falls?</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1491455/In-the-Name-of-RAM-How-India-Just-Dismantled-Its-Rural-Safety-Net"><span class="meta"><time datetime="2025-12-15">15 Dec 2025</time></span><span class="title">In the Name of RAM: How India Just Dismantled Its Rural Safety Net</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1491161/The-Great-Indian-Migration-Wave-150-Years-of-Invisible-Citizens"><span class="meta"><time datetime="2025-12-15">15 Dec 2025</time></span><span class="title">The Great Indian Migration Wave: 150 Years of Invisible Citizens</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1482935/The-Development-State-That-Showed-Up"><span class="meta"><time datetime="2025-12-12">12 Dec 2025</time></span><span class="title">The Development State That Showed Up</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1482740/The-Gas-Chamber-We-Call-Home"><span class="meta"><time datetime="2025-12-12">12 Dec 2025</time></span><span class="title">The Gas Chamber We Call Home</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1482374/The-Jobless-Recovery-Nobody-Wants-to-Explain"><span class="meta"><time datetime="2025-12-12">12 Dec 2025</time></span><span class="title">The Jobless Recovery Nobody Wants to Explain</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/10662/Data-Obfuscation-as-Modi-Operandi"><span class="meta"><time datetime="2021-08-03">3 Aug 2021</time></span><span class="title">Data Obfuscation as Modi Operandi</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/2082/The-Costs-of-Poor-Policy-Design"><span class="meta"><time datetime="2020-11-04">4 Nov 2020</time></span><span class="title">The Costs of Poor Policy Design</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1924/Safety-Nets-As-If-People-Matter"><span class="meta"><time datetime="2020-10-20">20 Oct 2020</time></span><span class="title">Safety Nets, As If People Matter</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1866/Meet-Mr-Stagflation"><span class="meta"><time datetime="2020-10-15">15 Oct 2020</time></span><span class="title">Meet Mr. Stagflation</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1799/The-Hats-Our-Kids-Should-Never-Wear"><span class="meta"><time datetime="2020-10-11">11 Oct 2020</time></span><span class="title">The Hats Our Kids Should Never Wear</span></a></li>
+          <li><a href="https://www.policygrounds.press/post/1796/The-Unemployment-Problem-Nobody-Wants-To-Talk-About"><span class="meta"><time datetime="2020-10-09">9 Oct 2020</time></span><span class="title">The Unemployment Problem Nobody Wants To Talk About</span></a></li>
         </ul>
       </details>
+      <!-- /build:archive -->
     </section>
 
     <section id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Projects</h2>
-      <div class="group">
-        <h3>Tools and data for development work</h3>
-        <ul class="links">
-          <li>
-            <a href="https://devdiscourses.impactmojo.in/">
-              <span class="title">Development Discourses</span>
-              <span class="meta">A curated library of 680+ research papers, books, and grey literature on development, social impact, and public policy for South Asia.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://varnasr.github.io/deveconomics-toolkit/">
-              <span class="title">DevEconomics Toolkit</span>
-              <span class="meta">11 open-source interactive Shiny apps for development economics: impact evaluation, poverty analysis, program design, and data exploration.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://varnasr.github.io/dev-case-studies/">
-              <span class="title">Dev Case Studies</span>
-              <span class="meta">A cited library of 208 development case studies from 117 countries.</span>
-            </a>
-          </li>
+      <!-- build:projects -->
+      <ul class="links pick">
+        <li><a href="https://www.postheroic.world/" class="featured"><span class="kicker">Today's pick · Books</span><span class="title">The Very Last Superhero</span><span class="meta">An illustrated speculative fiction novel set in a climate-collapsed India, following 14-year-old Sumati through surveillance, floodwater, and the rebirth of memory.</span></a></li>
+      </ul>
+      <div class="chips" role="group" aria-label="Show projects by type" hidden>
+        <button type="button" data-filter="all" aria-pressed="false">All</button>
+        <button type="button" data-filter="civic" aria-pressed="false">Civic tech</button>
+        <button type="button" data-filter="research" aria-pressed="false">Research tools</button>
+        <button type="button" data-filter="books" aria-pressed="false">Books</button>
+        <button type="button" data-filter="shops" aria-pressed="false">Shops and studios</button>
+      </div>
+      <div class="cat" data-cat="civic">
+        <h3>Civic tech <span class="count">13</span></h3>
+        <ul class="links grid">
+          <li><a href="https://delimit.in/"><span class="title">House of the People</span><span class="meta">A public education site on how the Lok Sabha's 543 seats are shared among the states, and what the bills before Parliament would change.</span></a></li>
+          <li><a href="https://offtheroll.in/"><span class="title">Off the Roll</span><span class="meta">Counts the names left off and deleted from India's electoral rolls in the Special Intensive Revision of 2025 and 2026, from tables published by the Election Commission and the states' Chief Electoral Officers.</span></a></li>
+          <li><a href="https://www.womenonrecord.net/"><span class="title">Women on Record</span><span class="meta">Crimes against women in India, as police and courts recorded them, 2014 to 2024, from the National Crime Records Bureau, with a free dataset.</span></a></li>
+          <li><a href="https://www.whogavetheorder.in/"><span class="title">Who Gave the Order</span><span class="meta">A citizen-led public record of when state power is used against citizens, with a source behind every claim.</span></a></li>
+          <li><a href="https://www.janvayu.in/"><span class="title">JanVayu</span><span class="meta">A citizen-led national archive of India's air quality crisis.</span></a></li>
+          <li><a href="https://democracybydesign.in/"><span class="title">Democracy by Design</span><span class="meta">A crowdsourced visual archive of the posters, placards and photography made by people in public movements.</span></a></li>
+          <li><a href="https://industrygroups.impactmojo.in/"><span class="title">Adani and Ambani, India's largest business houses</span><span class="meta">An open database of 386 Adani and Reliance infrastructure projects from 1999 to 2026, with a map, a searchable table and the sources behind every row.</span></a></li>
+          <li><a href="https://policydhara.impactmojo.in/"><span class="title">PolicyDhara</span><span class="meta">An auto-updating tracker of Indian development policy across more than twenty sectors.</span></a></li>
+          <li><a href="https://someperspective.info/"><span class="title">Some Perspective</span><span class="meta">India's political economy, 2004 to 2026. On 8 of 9 comparable measures, India's record since 2014 is worse than in the decade before.</span></a></li>
+          <li><a href="https://varnasr.github.io/Hyderabad-Electoral-Analysis/"><span class="title">Hyderabad Electoral Analysis</span><span class="meta">Party vote shares across five old-city Hyderabad assembly seats over six elections from 1999 to 2023, from Election Commission data, with a Census 2011 look at household conditions.</span></a></li>
+          <li><a href="https://sdgtracker.impactmojo.in/"><span class="title">SDG tracker</span><span class="meta">India's progress on all 17 UN Sustainable Development Goals, with scores, trends, radar charts and category breakdowns.</span></a></li>
+          <li><a href="https://climatetrace.impactmojo.in/"><span class="title">Climate TRACE India</span><span class="meta">Satellite-verified greenhouse-gas emissions for India from Climate TRACE, tracked facility by facility across power, manufacturing, transport, fossil fuels, agriculture and waste.</span></a></li>
+          <li><a href="https://devindicators.impactmojo.in/"><span class="title">India Development Indicators</span><span class="meta">An interactive dashboard of India's economic, health, education, infrastructure and environmental indicators, with live figures from the World Bank Open Data API.</span></a></li>
         </ul>
       </div>
-      <div class="group">
-        <h3>Maps and trackers</h3>
-        <ul class="links">
-          <li>
-            <a href="https://howindialives.impactmojo.in/">
-              <span class="title">How India Lives</span>
-              <span class="meta">259 state-level choropleth maps of India&#x27;s diversity.</span>
-            </a>
-          </li>
+      <div class="cat" data-cat="research">
+        <h3>Research tools <span class="count">8</span></h3>
+        <ul class="links grid">
+          <li><a href="https://varnasr.github.io/dev-case-studies/"><span class="title">Dev Case Studies</span><span class="meta">A cited library of 208 development case studies from 117 countries.</span></a></li>
+          <li><a href="https://devdiscourses.impactmojo.in/"><span class="title">Development Discourses</span><span class="meta">A curated library of 680+ research papers, books, and grey literature on development, social impact, and public policy for South Asia.</span></a></li>
+          <li><a href="https://varnasr.github.io/deveconomics-toolkit/"><span class="title">DevEconomics Toolkit</span><span class="meta">11 open-source interactive Shiny apps for development economics: impact evaluation, poverty analysis, program design, and data exploration.</span></a></li>
+          <li><a href="https://varnasr.github.io/devdata-practice/"><span class="title">DevData Practice</span><span class="meta">36 generators of realistic practice datasets for development economics.</span></a></li>
+          <li><a href="https://www.impactmojo.in/impactlex/"><span class="title">ImpactLex</span><span class="meta">A dictionary of development terms, defined for practitioners with South Asian examples.</span></a></li>
+          <li><a href="https://howindialives.impactmojo.in/"><span class="title">How India Lives</span><span class="meta">259 state-level choropleth maps of India's diversity.</span></a></li>
+          <li><a href="https://varnasr.github.io/BiharParichay-Project/"><span class="title">Bihar Parichay</span><span class="meta">A comprehensive academic resource on Bihar: geography, society, economy, culture and development.</span></a></li>
+          <li><a href="https://varnasr.github.io/Experiments/"><span class="title">Experiments</span><span class="meta">Tools that show their working, built to be read as much as used.</span></a></li>
         </ul>
       </div>
-      <div class="group">
-        <h3>Books and brands</h3>
-        <ul class="links">
-          <li>
-            <a href="https://whatcounts.in/">
-              <span class="title">The Measurement Trap</span>
-              <span class="meta">The companion site for the book, at whatcounts.in: a history of independent India told through the machinery it built to count itself, and the battles now being fought over them.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.postheroic.world/">
-              <span class="title">The Very Last Superhero</span>
-              <span class="meta">An illustrated speculative fiction novel set in a climate-collapsed India, following 14-year-old Sumati through surveillance, floodwater, and the rebirth of memory.</span>
-            </a>
-          </li>
+      <div class="cat" data-cat="books">
+        <h3>Books <span class="count">1</span></h3>
+        <ul class="links grid">
+          <li><a href="https://whatcounts.in/"><span class="title">The Measurement Trap</span><span class="meta">The companion site for the book, at whatcounts.in: a history of independent India told through the machinery it built to count itself, and the battles now being fought over them.</span></a></li>
         </ul>
       </div>
-      <details class="more">
-        <summary>More projects (9)</summary>
-      <div class="group">
-        <h3>Tools and data for development work</h3>
-        <ul class="links">
-          <li>
-            <a href="https://varnasr.github.io/devdata-practice/">
-              <span class="title">DevData Practice</span>
-              <span class="meta">36 generators of realistic practice datasets for development economics.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.impactmojo.in/impactlex/">
-              <span class="title">ImpactLex</span>
-              <span class="meta">A dictionary of development terms, defined for practitioners with South Asian examples.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://varnasr.github.io/Experiments/">
-              <span class="title">Experiments</span>
-              <span class="meta">Tools that show their working, built to be read as much as used.</span>
-            </a>
-          </li>
+      <div class="cat" data-cat="shops">
+        <h3>Shops and studios <span class="count">4</span></h3>
+        <ul class="links grid">
+          <li><a href="https://chromalie.page/"><span class="title">Chromalie</span><span class="meta">A free colouring studio by StoryWell Books.</span></a></li>
+          <li><a href="https://allthegoodstuff.club"><span class="title">AllTheGoodStuff</span><span class="meta">Researched buying guides to Indian craft objects and gifts.</span></a></li>
+          <li><a href="https://thepaperchime.in"><span class="title">PaperChime</span><span class="meta">Colour printable workbooks for Classes 1 to 12 at ₹199 each, and class sets for Classes 1 to 9 at ₹599.</span></a></li>
+          <li><a href="https://www.phototales.studio"><span class="title">PhotoTales</span><span class="meta">Beautiful, affordable wall art prints from travels around the world.</span></a></li>
         </ul>
       </div>
-      <div class="group">
-        <h3>Maps and trackers</h3>
-        <ul class="links">
-          <li>
-            <a href="https://varnasr.github.io/BiharParichay-Project/">
-              <span class="title">Bihar Parichay</span>
-              <span class="meta">A comprehensive academic resource on Bihar: geography, society, economy, culture and development.</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>Books and brands</h3>
-        <ul class="links">
-          <li>
-            <a href="https://chromalie.page/">
-              <span class="title">Chromalie</span>
-              <span class="meta">A free colouring studio by StoryWell Books.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.phototales.studio">
-              <span class="title">PhotoTales</span>
-              <span class="meta">Beautiful, affordable wall art prints from travels around the world.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://allthegoodstuff.club">
-              <span class="title">AllTheGoodStuff</span>
-              <span class="meta">Researched buying guides to Indian craft objects and gifts.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://thepaperchime.in">
-              <span class="title">PaperChime</span>
-              <span class="meta">Colour printable workbooks for Classes 1 to 12 at ₹199 each, and class sets for Classes 1 to 9 at ₹599.</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>Politics and democracy data</h3>
-        <ul class="links">
-          <li>
-            <a href="https://someperspective.info/">
-              <span class="title">Some Perspective</span>
-              <span class="meta">India&#x27;s political economy, 2004 to 2026. On 8 of 9 comparable measures, India&#x27;s record since 2014 is worse than in the decade before.</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-      </details>
+      <!-- /build:projects -->
     </section>
 
     <section id="work" aria-labelledby="work-heading">
       <h2 id="work-heading">Work</h2>
-      <ul class="links">
-          <li>
-            <a href="mailto:varna.sr@gmail.com?subject=Advisory%20work">
-              <span class="title">Advisory work in MEL and civic tech</span>
-              <span class="meta">I take on a small number of engagements. Write to me.</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.impactmojo.in">
-              <span class="title">ImpactMojo</span>
-              <span class="meta">Free learning for social impact</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://storywell.in/">
-              <span class="title">StoryWell Books</span>
-              <span class="meta">Indie publishing and community libraries</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://varna.substack.com">
-              <span class="title">The Research Rundown</span>
-              <span class="meta">Global development insights, on Substack</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://openstacks.dev">
-              <span class="title">OpenStacks</span>
-              <span class="meta">Open-source tools for social good</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.pinpointventures.in">
-              <span class="title">PinPoint Ventures</span>
-              <span class="meta">Research for equitable development</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://idealog.works/">
-              <span class="title">Idealog Works</span>
-              <span class="meta">Innovation ideation for 0-stage ideas</span>
-            </a>
-          </li>
+      <ul class="links grid">
+        <li><a href="mailto:varna.sr@gmail.com?subject=Advisory%20work" class="featured"><span class="kicker">Work with me</span><span class="title">Advisory work in MEL and civic tech</span><span class="meta">I take on a small number of engagements. Write to me.</span></a></li>
+        <li><a href="https://www.impactmojo.in"><span class="title">ImpactMojo</span><span class="meta">Free learning for social impact</span></a></li>
+        <li><a href="https://storywell.in/"><span class="title">StoryWell Books</span><span class="meta">Indie publishing and community libraries</span></a></li>
+        <li><a href="https://varna.substack.com"><span class="title">The Research Rundown</span><span class="meta">Global development insights, on Substack</span></a></li>
+        <li><a href="https://openstacks.dev"><span class="title">OpenStacks</span><span class="meta">Open-source tools for social good</span></a></li>
+        <li><a href="https://www.pinpointventures.in"><span class="title">PinPoint Ventures</span><span class="meta">Research for equitable development</span></a></li>
+        <li><a href="https://idealog.works/"><span class="title">Idealog Works</span><span class="meta">Innovation ideation for 0-stage ideas</span></a></li>
       </ul>
     </section>
 
     <section id="elsewhere" aria-labelledby="elsewhere-heading">
       <h2 id="elsewhere-heading">Elsewhere</h2>
       <ul class="links">
-          <li>
-            <a href="https://www.mainstreamweekly.net/article16497.html">
-              <span class="meta">Mainstream Weekly</span>
-              <span class="title">The Law That Eats Due Process: How UAPA Became India&#x27;s Preferred Tool for Preventive Detention</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.mainstreamweekly.net/article16463.html">
-              <span class="meta">Mainstream Weekly</span>
-              <span class="title">The Quiet Theft: How India&#x27;s Labour Codes Legalise the Dispossession of Workers</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.mainstreamweekly.net/article16397.html">
-              <span class="meta">Mainstream Weekly</span>
-              <span class="title">Bihar&#x27;s Two Democracies: Where Women Fought Back &amp; Where Hate Politics Won</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.deccanherald.com/opinion/on-bihar-s-border-democracy-s-missing-names-3768151">
-              <span class="meta">Deccan Herald</span>
-              <span class="title">On Bihar&#x27;s border, democracy&#x27;s missing names</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.policygrounds.press/comic/1493222/Grounding-Truths">
-              <span class="meta">PolicyGrounds</span>
-              <span class="title">Grounding Truths: a comic strip on development in India</span>
-            </a>
-          </li>
+        <li><a href="https://www.mainstreamweekly.net/article16463.html"><span class="meta">Mainstream Weekly</span><span class="title">The Quiet Theft: How India&#x27;s Labour Codes Legalise the Dispossession of Workers</span></a></li>
+        <li><a href="https://www.mainstreamweekly.net/article16397.html"><span class="meta">Mainstream Weekly</span><span class="title">Bihar&#x27;s Two Democracies: Where Women Fought Back &amp; Where Hate Politics Won</span></a></li>
+        <li><a href="https://www.deccanherald.com/opinion/on-bihar-s-border-democracy-s-missing-names-3768151"><span class="meta">Deccan Herald</span><span class="title">On Bihar&#x27;s border, democracy&#x27;s missing names</span></a></li>
+        <li><a href="https://www.policygrounds.press/comic/1493222/Grounding-Truths"><span class="meta">PolicyGrounds</span><span class="title">Grounding Truths: a comic strip on development in India</span></a></li>
       </ul>
     </section>
+    </main>
 
     <footer>
       <!-- build:updated -->
-      <p>Last updated 7 December 2026</p>
+      <p>Updated <time datetime="2026-12-07">7 December 2026</time></p>
       <!-- /build:updated -->
     </footer>
   </div>
+  <script>
+  (function () {
+    document.documentElement.classList.add('js');
+
+    // Project filter chips. Without JavaScript every category shows, with a heading.
+    var chips = document.querySelector('.chips');
+    if (chips) {
+      var cats = document.querySelectorAll('.cat');
+      var show = function (id) {
+        chips.querySelectorAll('button').forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.dataset.filter === id));
+        });
+        cats.forEach(function (c) { c.hidden = id !== 'all' && c.dataset.cat !== id; });
+        chips.parentNode.classList.toggle('filtered', id !== 'all');
+      };
+      chips.hidden = false;
+      chips.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (b) show(b.dataset.filter);
+      });
+      show('civic');
+    }
+
+    // Load the MailerLite and reCAPTCHA scripts after the page is ready, or as soon
+    // as someone touches the form, so they do not slow the first paint.
+    var loaded = false;
+    var loadForm = function () {
+      if (loaded) return;
+      loaded = true;
+      window.ml_webform_success_206179712146343741 = function () {
+        var $ = window.ml_jQuery || window.jQuery;
+        $('.ml-subscribe-form-206179712146343741 .row-success').show();
+        $('.ml-subscribe-form-206179712146343741 .row-form').hide();
+      };
+      ['https://www.google.com/recaptcha/api.js', 'https://groot.mailerlite.com/js/w/webforms.min.js'].forEach(function (src) {
+        var s = document.createElement('script');
+        s.src = src;
+        s.async = true;
+        document.head.appendChild(s);
+      });
+      fetch('https://assets.mailerlite.com/jsonp/2852103/forms/206179712146343741/takel').catch(function () {});
+    };
+    var form = document.querySelector('form.signup');
+    form.addEventListener('focusin', loadForm);
+    form.addEventListener('pointerdown', loadForm);
+    form.addEventListener('submit', function (e) {
+      if (!window.ml_jQuery) { e.preventDefault(); loadForm(); }
+    });
+    window.addEventListener('load', function () { setTimeout(loadForm, 1500); });
+
+    // Cookieless page and link counts with GoatCounter, only when a code is set above.
+    var gc = document.querySelector('meta[name="goatcounter"]').content.trim();
+    if (gc) {
+      var g = document.createElement('script');
+      g.async = true;
+      g.src = 'https://gc.zgo.at/count.js';
+      g.dataset.goatcounter = 'https://' + gc + '.goatcounter.com/count';
+      document.head.appendChild(g);
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href]');
+        if (!a || !window.goatcounter || !window.goatcounter.count) return;
+        var u = new URL(a.href, location.href);
+        if (u.host === location.host && u.protocol.indexOf('http') === 0) return;
+        window.goatcounter.count({ path: 'out/' + u.host + u.pathname, title: a.textContent.trim().slice(0, 80), event: true });
+      });
+    }
+  })();
+  </script>
 </body>
 </html>

@@ -1,0 +1,161 @@
+[
+ {
+  "id": "civic",
+  "name": "Civic tech",
+  "items": [
+   {
+    "title": "House of the People",
+    "url": "https://delimit.in/",
+    "meta": "A public education site on how the Lok Sabha's 543 seats are shared among the states, and what the bills before Parliament would change."
+   },
+   {
+    "title": "Off the Roll",
+    "url": "https://offtheroll.in/",
+    "meta": "Counts the names left off and deleted from India's electoral rolls in the Special Intensive Revision of 2025 and 2026, from tables published by the Election Commission and the states' Chief Electoral Officers."
+   },
+   {
+    "title": "Women on Record",
+    "url": "https://www.womenonrecord.net/",
+    "meta": "Crimes against women in India, as police and courts recorded them, 2014 to 2024, from the National Crime Records Bureau, with a free dataset."
+   },
+   {
+    "title": "Who Gave the Order",
+    "url": "https://www.whogavetheorder.in/",
+    "meta": "A citizen-led public record of when state power is used against citizens, with a source behind every claim."
+   },
+   {
+    "title": "JanVayu",
+    "url": "https://www.janvayu.in/",
+    "meta": "A citizen-led national archive of India's air quality crisis."
+   },
+   {
+    "title": "Democracy by Design",
+    "url": "https://democracybydesign.in/",
+    "meta": "A crowdsourced visual archive of the posters, placards and photography made by people in public movements."
+   },
+   {
+    "title": "Adani and Ambani, India's largest business houses",
+    "url": "https://industrygroups.impactmojo.in/",
+    "meta": "An open database of 386 Adani and Reliance infrastructure projects from 1999 to 2026, with a map, a searchable table and the sources behind every row."
+   },
+   {
+    "title": "PolicyDhara",
+    "url": "https://policydhara.impactmojo.in/",
+    "meta": "An auto-updating tracker of Indian development policy across more than twenty sectors."
+   },
+   {
+    "title": "Some Perspective",
+    "url": "https://someperspective.info/",
+    "meta": "India's political economy, 2004 to 2026. On 8 of 9 comparable measures, India's record since 2014 is worse than in the decade before."
+   },
+   {
+    "title": "Hyderabad Electoral Analysis",
+    "url": "https://varnasr.github.io/Hyderabad-Electoral-Analysis/",
+    "meta": "Party vote shares across five old-city Hyderabad assembly seats over six elections from 1999 to 2023, from Election Commission data, with a Census 2011 look at household conditions."
+   },
+   {
+    "title": "SDG tracker",
+    "url": "https://sdgtracker.impactmojo.in/",
+    "meta": "India's progress on all 17 UN Sustainable Development Goals, with scores, trends, radar charts and category breakdowns."
+   },
+   {
+    "title": "Climate TRACE India",
+    "url": "https://climatetrace.impactmojo.in/",
+    "meta": "Satellite-verified greenhouse-gas emissions for India from Climate TRACE, tracked facility by facility across power, manufacturing, transport, fossil fuels, agriculture and waste."
+   },
+   {
+    "title": "India Development Indicators",
+    "url": "https://devindicators.impactmojo.in/",
+    "meta": "An interactive dashboard of India's economic, health, education, infrastructure and environmental indicators, with live figures from the World Bank Open Data API."
+   }
+  ]
+ },
+ {
+  "id": "research",
+  "name": "Research tools",
+  "items": [
+   {
+    "title": "Dev Case Studies",
+    "url": "https://varnasr.github.io/dev-case-studies/",
+    "meta": "A cited library of 208 development case studies from 117 countries."
+   },
+   {
+    "title": "Development Discourses",
+    "url": "https://devdiscourses.impactmojo.in/",
+    "meta": "A curated library of 680+ research papers, books, and grey literature on development, social impact, and public policy for South Asia."
+   },
+   {
+    "title": "DevEconomics Toolkit",
+    "url": "https://varnasr.github.io/deveconomics-toolkit/",
+    "meta": "11 open-source interactive Shiny apps for development economics: impact evaluation, poverty analysis, program design, and data exploration."
+   },
+   {
+    "title": "DevData Practice",
+    "url": "https://varnasr.github.io/devdata-practice/",
+    "meta": "36 generators of realistic practice datasets for development economics."
+   },
+   {
+    "title": "ImpactLex",
+    "url": "https://www.impactmojo.in/impactlex/",
+    "meta": "A dictionary of development terms, defined for practitioners with South Asian examples."
+   },
+   {
+    "title": "How India Lives",
+    "url": "https://howindialives.impactmojo.in/",
+    "meta": "259 state-level choropleth maps of India's diversity."
+   },
+   {
+    "title": "Bihar Parichay",
+    "url": "https://varnasr.github.io/BiharParichay-Project/",
+    "meta": "A comprehensive academic resource on Bihar: geography, society, economy, culture and development."
+   },
+   {
+    "title": "Experiments",
+    "url": "https://varnasr.github.io/Experiments/",
+    "meta": "Tools that show their working, built to be read as much as used."
+   }
+  ]
+ },
+ {
+  "id": "books",
+  "name": "Books",
+  "items": [
+   {
+    "title": "The Measurement Trap",
+    "url": "https://whatcounts.in/",
+    "meta": "The companion site for the book, at whatcounts.in: a history of independent India told through the machinery it built to count itself, and the battles now being fought over them."
+   },
+   {
+    "title": "The Very Last Superhero",
+    "url": "https://www.postheroic.world/",
+    "meta": "An illustrated speculative fiction novel set in a climate-collapsed India, following 14-year-old Sumati through surveillance, floodwater, and the rebirth of memory."
+   }
+  ]
+ },
+ {
+  "id": "shops",
+  "name": "Shops and studios",
+  "items": [
+   {
+    "title": "Chromalie",
+    "url": "https://chromalie.page/",
+    "meta": "A free colouring studio by StoryWell Books."
+   },
+   {
+    "title": "AllTheGoodStuff",
+    "url": "https://allthegoodstuff.club",
+    "meta": "Researched buying guides to Indian craft objects and gifts."
+   },
+   {
+    "title": "PaperChime",
+    "url": "https://thepaperchime.in",
+    "meta": "Colour printable workbooks for Classes 1 to 12 at ₹199 each, and class sets for Classes 1 to 9 at ₹599."
+   },
+   {
+    "title": "PhotoTales",
+    "url": "https://www.phototales.studio",
+    "meta": "Beautiful, affordable wall art prints from travels around the world."
+   }
+  ]
+ }
+]
