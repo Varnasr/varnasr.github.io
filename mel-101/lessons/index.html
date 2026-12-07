@@ -13,7 +13,7 @@
   <div class="page lesson">
     <p class="crumb"><a href="../">MEL 101</a></p>
     <header class="lesson-head">
-      <h1>MEL 101: the lessons</h1>
+      <h1>MEL 101: The Lessons</h1>
       <p class="time">Six lessons and one optional lesson, about 15 minutes each. Written by Varna Sri Raman.</p>
     </header>
     <main>
@@ -31,5 +31,16 @@
     </main>
     <footer><p class="small">Reply to any MEL 101 email with your questions.</p></footer>
   </div>
+  <script>
+    // Cookieless page and link counts with GoatCounter (dashboard: varna.goatcounter.com).
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href]');
+      if (!a || !window.goatcounter || !window.goatcounter.count) return;
+      var u = new URL(a.href, location.href);
+      if (u.host === location.host && u.protocol.indexOf('http') === 0) return;
+      window.goatcounter.count({ path: 'out/' + u.host + u.pathname, title: a.textContent.trim().slice(0, 80), event: true });
+    });
+  </script>
+  <script data-goatcounter="https://varna.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

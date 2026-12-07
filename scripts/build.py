@@ -98,7 +98,7 @@ def render_archive(essays):
     rest = essays[LATEST_COUNT:]
     rows = "\n".join(essay_item(e, indent="          ") for e in rest)
     return (f'      <details class="more">\n'
-            f'        <summary>All essays and comics <span class="count">{len(rest)} more</span></summary>\n'
+            f'        <summary>All Essays and Comics <span class="count">{len(rest)} more</span></summary>\n'
             f'        <ul class="links essays">\n{rows}\n        </ul>\n'
             f'      </details>')
 
@@ -118,7 +118,7 @@ def render_projects(today):
     pool = [(c, p) for c in cats for p in c["items"]]
     pick_cat, pick = pool[today.toordinal() % len(pool)]
     out = ['      <ul class="links pick">',
-           project_item(pick, "        ", "featured", f"Today's pick · {pick_cat['name']}"),
+           project_item(pick, "        ", "featured", f"Today's Pick · {pick_cat['name']}"),
            '      </ul>',
            '      <div class="chips" role="group" aria-label="Show projects by type" hidden>',
            '        <button type="button" data-filter="all" aria-pressed="false">All</button>']

@@ -13,7 +13,7 @@
   <div class="page lesson">
     <p class="crumb"><a href="../">MEL 101</a> / Optional lesson 7</p>
     <header class="lesson-head">
-      <h1>Measurement in civic tech and digital public services</h1>
+      <h1>Measurement in Civic Tech and Digital Public Services</h1>
       <p class="time">About 15 minutes (optional). Written by Varna Sri Raman.</p>
     </header>
     <main>
@@ -22,7 +22,7 @@
 
 <p>A digital tool produces a great deal of data on its own: logins, clicks, forms submitted. That data is monitoring data, and it is easy to mistake for evidence that the tool works. This lesson is about asking the next questions. Did people finish the task? Did anyone in government respond? Did the service improve for the people who needed it?</p>
 
-<h2>Four numbers a digital service should track</h2>
+<h2>Four Numbers a Digital Service Should Track</h2>
 <p>The GOV.UK Service Manual tells the teams that build UK government digital services that they must collect data on four key performance indicators. I am not suggesting your tool must copy them. They are a clear model of what to measure from the first day.</p>
 <ul>
 <li>Cost per transaction: what it costs the government each time someone completes the task.</li>
@@ -32,7 +32,7 @@
 </ul>
 <p>The manual also tells teams to plan how they will measure from the start, to include users who get help from another person in the completion rate, and to look at the step where people drop out and at which groups find it harder.</p>
 
-<h2>Use is not the same as impact</h2>
+<h2>Use Is Not the Same as Impact</h2>
 <p>Peixoto and Fox reviewed 23 digital platforms in the global South that were meant to give citizens a voice in public service delivery. They separate two things. The first is uptake, which they call "yelp": how many people use the platform. The second is government response, which they call "teeth": whether providers act on what citizens say. Their conclusion is that these platforms have increased the capacity of policymakers and senior managers to respond, but most have yet to influence their willingness to do so.</p>
 <p>The lesson for your results chain is to put a link for government action between the usage numbers and the service improvement. For a grievance portal, the chain might read like this.</p>
 <ol>
@@ -44,20 +44,20 @@
 </ol>
 <p>Steps 1 and 2 are what most dashboards show. Steps 3 to 5 are where the value lies, and they need data from outside the tool, such as the office's own records and follow-up with complainants.</p>
 
-<h2>An example of evaluating a digital system</h2>
+<h2>An Example of Evaluating a Digital System</h2>
 <p>The Andhra Pradesh smartcard study from Lessons 4 and 5 evaluated a digital payments system for the employment guarantee scheme and for pensions. The researchers did not rely on the system's own logs. They randomised the rollout. They surveyed households and compared survey reports with official records. They found faster and more predictable payments and less leakage in the employment scheme, without reducing access. They also described the rollout as incompletely implemented. A plain account of what a tool did and did not achieve is more useful to the next team than a polished one.</p>
 
-<h2>Who is left out</h2>
+<h2>Who Is Left Out</h2>
 <p>Look at your numbers by group. Compare women with men and older people with younger people. Compare users of different languages. Compare people who use shared or low-cost phones. A tool with a high overall completion rate can still fail the group that most needs it.</p>
 
-<h2>Personal data</h2>
+<h2>Personal Data</h2>
 <p>MEL for a digital tool often involves personal data. According to the Ministry of Electronics and Information Technology's explanatory note to the Digital Personal Data Protection Rules, 2025, a notice must be clear, stand apart from other information and use plain language. It must list the personal data collected and describe the purpose of processing. The note says that some of the rules take effect at a later date, so check the current dates and take legal advice for your own project. Collect only the data your indicators need, say why you are collecting it and keep it secure.</p>
 
-<h2>Try it</h2>
+<h2>Try It</h2>
 <p>Choose a civic tech tool or digital service you know. Write its results chain in five links, starting from "people know it exists" and ending with a change in the service. Beside each link write one indicator and one source of data. Mark the links where the tool's own data cannot answer the question.</p>
 
 <div class="sheet">
-<h2>Keep this: results chain for a digital tool</h2>
+<h2>Keep This: Results Chain for a Digital Tool</h2>
 <div class="tablewrap"><table>
 <thead><tr><th>Link</th><th>What has to happen</th><th>Indicator</th><th>Source of data</th><th>Whether the tool's own data can answer it</th></tr></thead>
 <tbody>
@@ -82,5 +82,16 @@
     <nav class="lessonnav" aria-label="Lesson navigation"><span><a href="../lesson-6/">Lesson 6: Evaluation and learning</a></span><span><a href="../">All lessons</a></span></nav>
     <footer><p class="small">You can print this page and keep the sheet. Questions? Reply to any MEL 101 email.</p></footer>
   </div>
+  <script>
+    // Cookieless page and link counts with GoatCounter (dashboard: varna.goatcounter.com).
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href]');
+      if (!a || !window.goatcounter || !window.goatcounter.count) return;
+      var u = new URL(a.href, location.href);
+      if (u.host === location.host && u.protocol.indexOf('http') === 0) return;
+      window.goatcounter.count({ path: 'out/' + u.host + u.pathname, title: a.textContent.trim().slice(0, 80), event: true });
+    });
+  </script>
+  <script data-goatcounter="https://varna.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
