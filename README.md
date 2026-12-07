@@ -1,37 +1,33 @@
 # Varna Sri Raman, links page
 
-A free, static, single-page site to replace the out-of-date Linktree (linktr.ee/Varnasr) as the Instagram link in bio. Nothing on this page has been published yet. Do not put it live, and do not change the Instagram bio, until Varna says yes.
-
-The suggested GitHub Pages address, once she approves it, is <https://varnasr.github.io/>. Open Graph tags and the canonical URL in `index.html` already use that address. If the repo is given a different name, update those URLs to match.
+The Instagram link in bio for @varnasriraman, served by GitHub Pages at <https://varnasr.github.io/> from the `main` branch. It also hosts the MEL 101 email course page at `/mel-101/`.
 
 ## Files
 
-- `index.html` is the whole site, with markup and CSS together. There is no external JavaScript, and there are no trackers. The Projects section sits just after Start here. To add a project, copy an existing `<li>` in the right group under `#projects`.
-- `assets/avatar.jpg` is Varna's portrait, saved from the Linktree header.
-- `assets/og-image.png` is the 1200 by 630 image used when the link is shared.
-- `update-links.md` is the short procedure for adding a new PolicyGrounds essay at the top of Start here, after an Instagram post goes out.
-- `notes.md` records the Linktree items that were left out and the URL checks. It also lists the questions for Varna.
+- `index.html` is the links page, with markup and CSS together.
+- `data/essays.json` is the full list of PolicyGrounds essays and comics, newest first.
+- `data/spotlight.json` is the pool of projects that "Today's pick" rotates through.
+- `scripts/build.py` rewrites the parts of `index.html` that sit between `<!-- build:NAME -->` and `<!-- /build:NAME -->` markers: the Latest list, the essay archive, Today's pick and the footer date.
+- `.github/workflows/update-links.yml` runs `scripts/build.py` four times a day, commits any change and asks GitHub Pages to rebuild.
+- `mel-101/` is the course landing page and the lesson pages. The lesson pages are marked `noindex` and left out of the sitemap, so they stay reachable from the course emails without showing up in search.
+- `assets/` holds the portrait and the image used when the link is shared.
 
-## How to add a link
+## How the essay list updates
 
-For the usual case, a new PolicyGrounds essay after its Instagram post, follow `update-links.md`.
+You do not need to do anything after a new PolicyGrounds post. The workflow reads <https://www.policygrounds.press/rss>, which holds only the 20 newest items, and adds anything new to `data/essays.json`. Older essays stay in the archive. The five newest appear under "Latest from PolicyGrounds" and the rest sit in the collapsed list below them. Comics from the feed are included and marked "Comic".
 
-For any other link (a new Work or Elsewhere item):
+To run it by hand, open the Actions tab, choose "Update essays and today's pick" and press "Run workflow". On a computer, `python3 scripts/build.py` does the same, and `python3 scripts/build.py --no-fetch` rebuilds from `data/` without the network.
 
-1. Open `index.html` and find the right section (`id="work"` or `id="elsewhere"`).
-2. Copy an existing `<li>` in that section and paste it where the new link should sit.
-3. Change the `href` and the title text. If the link has a source or a date, put that in the `<span class="meta">`. Otherwise omit that span, as the Work links do.
-4. Change the "Last updated" line in the footer to today's date.
-5. Check the page in a browser window about 390px wide, and confirm the new title wraps cleanly.
+To fix an essay title or remove an item, edit `data/essays.json` and run the script. Do not edit the generated blocks in `index.html` by hand, because the next run overwrites them.
 
-## How to publish, when Varna has said yes
+## Today's pick
 
-These steps are written down so they are ready. Do not carry them out in this folder's first build.
+One project from `data/spotlight.json` is shown each day. The choice depends only on the date in India, so every visitor sees the same pick that day, and it changes after the first workflow run after midnight IST. To add or remove a project from the rotation, edit `data/spotlight.json`. The four civic tech projects that are always visible are left out of the pool.
 
-1. Create a public repository named `links` under the GitHub account Varnasr.
-2. Copy the contents of this folder into the repository (the `index.html` file should sit at the repo root, with `assets/` beside it).
-3. In the repo settings, turn on GitHub Pages from the `main` branch, at the root.
-4. Visit <https://varnasr.github.io/> and confirm the page loads, then try a couple of links.
-5. Only after that looks right, and only after Varna's explicit yes, replace the Instagram bio link with that address. Leave Linktree untouched until she decides what to do with it.
+## Other links
 
-If Open Graph previews look wrong after a first publish, the usual cause is that the absolute image URL in the `<meta property="og:image">` tag does not match the live address.
+The civic tech, projects, work and elsewhere sections are ordinary HTML in `index.html`. To add one, copy an existing `<li>` in that section and change the `href`, title and `<span class="meta">` text. Check the page in a window about 390px wide afterwards.
+
+## The signup form
+
+The MEL 101 form on the homepage and on `/mel-101/` is the same MailerLite embedded form (account 2852103, form 206179712146343741), with reCAPTCHA and double opt-in. If the form is changed in MailerLite, update both copies.
