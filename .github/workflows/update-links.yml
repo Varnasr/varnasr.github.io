@@ -32,7 +32,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html data/essays.json
+          git add index.html data/essays.json sitemap.xml
           git commit -m "Update essays and today's pick"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
