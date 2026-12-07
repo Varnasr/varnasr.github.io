@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEL 101: a free email course | Varna Sri Raman</title>
+  <meta name="description" content="A free email course with six short lessons on MEL, by Varna Sri Raman.">
+  <link rel="canonical" href="https://varnasr.github.io/mel-101/">
+  <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
+  <meta name="theme-color" content="#F3EEE5">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MEL 101: a free email course">
+  <meta property="og:description" content="Six short lessons on MEL, by Varna Sri Raman.">
+  <meta property="og:url" content="https://varnasr.github.io/mel-101/">
+  <!-- Add an og:image once a share card exists. The links page uses assets/og-image.png at 1200 by 630. -->
+  <style>
+:root {
+  --bg: #F3EEE5;
+  --paper: #FFFCF7;
+  --ink: #1C1814;
+  --muted: #5E574F;
+  --line: #E0D8CC;
+  --accent: #8F3D2C;
+  --accent-soft: #F3E4DD;
+  --shadow: 0 1px 2px rgba(28, 24, 20, 0.06);
+  --radius: 14px;
+  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+a { color: inherit; }
+.page {
+  width: min(26rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+header {
+  text-align: center;
+  margin-bottom: 2.25rem;
+}
+.avatar {
+  width: 6.5rem;
+  height: 6.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  background: var(--line);
+  display: block;
+  margin: 0 auto 1.1rem;
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 2.05rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.55rem;
+}
+.bio {
+  margin: 0 auto 1.15rem;
+  max-width: 22rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+}
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  text-decoration: none;
+}
+.socials a:hover,
+.socials a:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.socials a:focus-visible,
+.links a:focus-visible,
+.more > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+section { margin: 0 0 1.75rem; }
+h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.28rem;
+  margin: 0 0 0.8rem;
+  color: var(--ink);
+}
+.links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.links a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.15rem;
+  min-height: 3.35rem;
+  padding: 0.85rem 1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.links a:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.links a.featured {
+  border-color: var(--accent);
+  border-width: 1.5px;
+  padding: 1rem 1.05rem;
+  min-height: 4rem;
+}
+.links .meta {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+}
+.links .title {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+.links a.featured .title {
+  font-size: 1.14rem;
+}
+.more { margin-top: 0.6rem; }
+.more > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3.35rem;
+  padding: 0.85rem 1rem;
+  border: 1px dashed var(--accent);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--accent);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+}
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::after {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(45deg);
+  margin-left: 0.75rem;
+  flex-shrink: 0;
+}
+.more[open] > summary {
+  margin-bottom: 0.6rem;
+}
+.more[open] > summary::after {
+  transform: rotate(225deg);
+  margin-top: 0.3rem;
+}
+footer {
+  margin-top: 2.25rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+footer p { margin: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .links a { transition: none; }
+}
+  
+.draft-note {
+  background: #FFF4C2;
+  border: 1px solid #D9B800;
+  border-radius: var(--radius);
+  padding: 0.7rem 0.9rem;
+  margin: 0 0 1.5rem;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.lede { margin: 0 0 1.5rem; font-size: 1.05rem; line-height: 1.55; }
+.lessons { list-style: none; counter-reset: lesson; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.lessons li {
+  counter-increment: lesson;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 0.85rem 1rem 0.85rem 3.1rem;
+  position: relative;
+}
+.lessons li::before {
+  content: counter(lesson);
+  position: absolute;
+  left: 1rem;
+  top: 0.8rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--serif);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lessons .title { display: block; font-family: var(--serif); font-size: 1.08rem; }
+.lessons .meta { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 0.1rem; }
+p { margin: 0 0 0.9rem; }
+.small { color: var(--muted); font-size: 0.92rem; line-height: 1.45; }
+form.signup {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.1rem 1rem 1rem;
+}
+form.signup label { display: block; font-size: 0.95rem; margin: 0 0 0.3rem; }
+form.signup input[type="email"],
+form.signup input[type="text"] {
+  width: 100%;
+  font: inherit;
+  padding: 0.7rem 0.8rem;
+  margin: 0 0 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+}
+form.signup .consent { display: flex; gap: 0.6rem; align-items: flex-start; margin: 0 0 1rem; font-size: 0.92rem; line-height: 1.4; }
+form.signup .consent input { margin-top: 0.2rem; flex: none; }
+form.signup button {
+  width: 100%;
+  font: inherit;
+  padding: 0.8rem 1rem;
+  border: 0;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+form.signup button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.back { text-align: center; margin-top: 2rem; font-size: 0.95rem; }
+.tag { display: inline-block; background: #FFF4C2; border: 1px solid #D9B800; border-radius: 6px; padding: 0 0.4rem; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img class="avatar" src="assets/avatar.jpg" width="400" height="400" alt="Portrait of Varna Sri Raman">
+      <h1>MEL 101</h1>
+      <p class="bio">A free email course on the basics of MEL, by Varna Sri Raman.</p>
+    </header>
+
+    <div class="draft-note" role="note">Draft. The sign-up form below is not connected to an email tool yet. Remove this notice before publishing.</div>
+
+    <section aria-labelledby="about-course">
+      <h2 id="about-course">What the course covers</h2>
+      <p class="lede">MEL means monitoring and evaluation, together with learning from them. The course has six short lessons and one optional lesson on building a measurement system that a programme team will use. A lesson reaches your inbox every three days, and each takes about 15 minutes to read.</p>
+      <ol class="lessons">
+        <li><span class="title">What MEL is for</span><span class="meta">How the three parts of MEL differ, and who needs which information.</span></li>
+        <li><span class="title">Theory of change</span><span class="meta">Writing down why you expect a programme to work and what has to be true for it to work.</span></li>
+        <li><span class="title">Theory into a results framework</span><span class="meta">Separating what goes in from what comes out, and both from what changes for people.</span></li>
+        <li><span class="title">Indicators and baselines</span><span class="meta">Writing indicators that someone else could measure in the same way, and setting a starting point.</span></li>
+        <li><span class="title">Collecting data you can trust</span><span class="meta">Choosing a method and mapping who handles each number. Checking quality before you report.</span></li>
+        <li><span class="title">Evaluation and learning</span><span class="meta">Framing evaluation questions with the OECD criteria. Reporting back to participants as well as to funders. Making time to act on what you find.</span></li>
+        <li><span class="title">Optional: measurement in civic tech and digital public services <span class="tag">[Varna to confirm the focus]</span></span><span class="meta">What to count when the programme is a digital tool, and how to tell use from impact.</span></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="sheets">
+      <h2 id="sheets">A sheet to keep from each lesson</h2>
+      <p>Every lesson ends with a one-page sheet that you can print and fill in for your own programme. Each lesson also lists the public sources it uses, so you can check them yourself.</p>
+    </section>
+
+    <section aria-labelledby="who">
+      <h2 id="who">Who it is for</h2>
+      <p>Programme managers and MEL officers who are new to the role. People in funding agencies or civic tech teams who need to read MEL reports, or to build measurement into a project.</p>
+    </section>
+
+    <section aria-labelledby="join">
+      <h2 id="join">Join the course</h2>
+      <!--
+        PASTE THE EMAIL TOOL'S EMBEDDED FORM HERE (for MailerLite: Forms, Embedded forms, Copy HTML).
+        Delete the placeholder form below when you do. Keep the consent line so that sign-up is an explicit yes.
+      -->
+      <form class="signup" action="#" method="post" onsubmit="return false;">
+        <label for="name">First name (optional)</label>
+        <input id="name" name="name" type="text" autocomplete="given-name">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label class="consent" for="consent"><input id="consent" name="consent" type="checkbox" required><span>I agree to receive the MEL 101 emails from Varna Sri Raman, including a few short emails at the end about working with her. I can unsubscribe at any time.</span></label>
+        <button type="submit">Send me MEL 101</button>
+      </form>
+      <p class="small" style="margin-top:0.8rem">I use your address only to send this course. After the lessons I will send a few short emails about how I work with organisations. You can unsubscribe with one link in any email. [Privacy note link to be added.]</p>
+    </section>
+
+    <section aria-labelledby="me">
+      <h2 id="me">About me</h2>
+      <p>I am Varna Sri Raman, a development economist (PhD, TISS) who works in social research and in MEL. I am the author of The Measurement Trap, a book on how India has measured social progress.</p>
+      <!-- Varna to confirm the bio line and the status of The Measurement Trap (Routledge) before publishing. -->
+      <p>I take on a small number of advisory engagements in MEL and in civic tech. If you would like to talk about one, write to me at [email address to be confirmed].</p>
+    </section>
+
+    <p class="back"><a href="https://varnasr.github.io/">All my links</a></p>
+
+    <footer>
+      <p class="small" style="text-align:center">Last updated [date to be filled when published]</p>
+    </footer>
+  </div>
+</body>
+</html>
