@@ -1,7 +1,7 @@
 [
  {
   "id": "civic",
-  "name": "Civic tech",
+  "name": "Civic Tech",
   "items": [
    {
     "title": "House of the People",
@@ -72,7 +72,7 @@
  },
  {
   "id": "research",
-  "name": "Research tools",
+  "name": "Research Tools",
   "items": [
    {
     "title": "Dev Case Studies",
@@ -134,7 +134,7 @@
  },
  {
   "id": "shops",
-  "name": "Shops and studios",
+  "name": "Shops and Studios",
   "items": [
    {
     "title": "Chromalie",

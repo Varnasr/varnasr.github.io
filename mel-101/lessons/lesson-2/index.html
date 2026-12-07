@@ -13,14 +13,14 @@
   <div class="page lesson">
     <p class="crumb"><a href="../">MEL 101</a> / Lesson 2 of 6</p>
     <header class="lesson-head">
-      <h1>Theory of change</h1>
+      <h1>Theory of Change</h1>
       <p class="time">About 15 minutes. Written by Varna Sri Raman.</p>
     </header>
     <main>
 
 <p>A theory of change is a written explanation of why you expect your activities to lead to the change you want. It names each step in between, and it says what has to be true for each step to happen. The assumptions are the useful part, because you can check them.</p>
 
-<h2>Building one, backwards</h2>
+<h2>Building One, Backwards</h2>
 <ol>
 <li>Write the change you want in one sentence. Say who changes and where.</li>
 <li>Ask what has to be true just before that change. Write it down. Ask the same question about each answer, and stop when you reach something your programme can do itself.</li>
@@ -30,7 +30,7 @@
 <li>Draw it. A row of boxes with arrows is enough.</li>
 </ol>
 
-<h2>A worked example: Teaching at the Right Level</h2>
+<h2>A Worked Example: Teaching at the Right Level</h2>
 <p>I built this example from a public source, J-PAL's case study of Pratham's Teaching at the Right Level programme (TaRL), so that you can check every statement. Every fact and number below comes from the two sources listed at the end of the page. The way I arranged them into a theory of change is my own.</p>
 
 <div class="tablewrap"><table>
@@ -53,7 +53,7 @@
 
 <p>Look at what the assumptions did for the team. The first one failed in the first two attempts, and the failure told the team what to fix. A theory of change that left that assumption unwritten would not have shown anyone where to look.</p>
 
-<h2>Four questions to test your own</h2>
+<h2>Four Questions to Test Your Own</h2>
 <ul>
 <li>Plausible: each step follows from the one before it.</li>
 <li>Feasible: your team can deliver the activities with the money and time it has.</li>
@@ -61,11 +61,11 @@
 <li>Fits the context: it was written with the people it affects, and it allows for local conditions and power dynamics.</li>
 </ul>
 
-<h2>Try it</h2>
+<h2>Try It</h2>
 <p>Pick a programme you know well. Fill in the sheet below. Stop at three assumptions. Rate the strength of the evidence for each one on a simple scale. The weakest assumption is the first one to test.</p>
 
 <div class="sheet">
-<h2>Keep this: theory of change sheet</h2>
+<h2>Keep This: Theory of Change Sheet</h2>
 <div class="tablewrap"><table>
 <tbody>
 <tr><th>Problem</th><td>&nbsp;</td></tr>
@@ -93,5 +93,16 @@
     <nav class="lessonnav" aria-label="Lesson navigation"><span><a href="../lesson-1/">Lesson 1: What MEL is for</a></span><span><a href="../lesson-3/">Lesson 3: Theory into a results framework</a></span></nav>
     <footer><p class="small">You can print this page and keep the sheet. Questions? Reply to any MEL 101 email.</p></footer>
   </div>
+  <script>
+    // Cookieless page and link counts with GoatCounter (dashboard: varna.goatcounter.com).
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href]');
+      if (!a || !window.goatcounter || !window.goatcounter.count) return;
+      var u = new URL(a.href, location.href);
+      if (u.host === location.host && u.protocol.indexOf('http') === 0) return;
+      window.goatcounter.count({ path: 'out/' + u.host + u.pathname, title: a.textContent.trim().slice(0, 80), event: true });
+    });
+  </script>
+  <script data-goatcounter="https://varna.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
