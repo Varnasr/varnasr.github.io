@@ -4,6 +4,11 @@
   "name": "Civic Tech",
   "items": [
    {
+    "title": "Women on Record",
+    "url": "https://www.womenonrecord.net/",
+    "meta": "Crimes against women in India, as police and courts recorded them, 2014 to 2024, from the National Crime Records Bureau, with a free dataset."
+   },
+   {
     "title": "House of the People",
     "url": "https://delimit.in/",
     "meta": "A public education site on how the Lok Sabha's 543 seats are shared among the states, and what the bills before Parliament would change."
@@ -14,9 +19,9 @@
     "meta": "Counts the names left off and deleted from India's electoral rolls in the Special Intensive Revision of 2025 and 2026, from tables published by the Election Commission and the states' Chief Electoral Officers."
    },
    {
-    "title": "Women on Record",
-    "url": "https://www.womenonrecord.net/",
-    "meta": "Crimes against women in India, as police and courts recorded them, 2014 to 2024, from the National Crime Records Bureau, with a free dataset."
+    "title": "Women in the NFHS",
+    "url": "https://varnasr.github.io/Experiments/women-indicators/",
+    "meta": "Women's health, work, assets, agency and safety in every Indian state, across five rounds of the National Family Health Survey since 1992-93."
    },
    {
     "title": "Who Gave the Order",
@@ -34,6 +39,11 @@
     "meta": "A crowdsourced visual archive of the posters, placards and photography made by people in public movements."
    },
    {
+    "title": "Unpaid Care Valuation",
+    "url": "https://varnasr.github.io/Experiments/care-valuation/",
+    "meta": "What unpaid domestic and care work is worth at market wages, for women and men in every Indian state, in 2019 and 2024."
+   },
+   {
     "title": "Adani and Ambani, India's largest business houses",
     "url": "https://industrygroups.impactmojo.in/",
     "meta": "An open database of 386 Adani and Reliance infrastructure projects from 1998 to 2026, with a map, a searchable table and the sources behind every row."
@@ -47,11 +57,6 @@
     "title": "Some Perspective",
     "url": "https://someperspective.info/",
     "meta": "India's political economy, 2004 to 2026. On 8 of 9 comparable measures, India's record since 2014 is worse than in the decade before."
-   },
-   {
-    "title": "Hyderabad Electoral Analysis",
-    "url": "https://varnasr.github.io/Hyderabad-Electoral-Analysis/",
-    "meta": "Party vote shares across five old-city Hyderabad assembly seats over six elections from 1999 to 2023, from Election Commission data, with a Census 2011 look at household conditions."
    },
    {
     "title": "SDG tracker",
@@ -103,11 +108,6 @@
     "title": "How India Lives",
     "url": "https://howindialives.impactmojo.in/",
     "meta": "256 state-level choropleth maps of India's diversity."
-   },
-   {
-    "title": "Bihar Parichay",
-    "url": "https://varnasr.github.io/BiharParichay-Project/",
-    "meta": "A comprehensive academic resource on Bihar: geography, society, economy, culture and development."
    },
    {
     "title": "Experiments",
