@@ -5,6 +5,9 @@ What it does, in order:
 1. Reads the PolicyGrounds RSS feed (it holds only the newest 20 items) and
    merges any new essays or comics into data/essays.json, which keeps the
    full archive. Titles and times from the feed replace older values.
+   The feed is rebuilt only about once a day, so the script also reads the
+   PolicyGrounds homepage, which lists new essays at once, and takes current
+   titles and any essay the feed does not have yet from there.
 2. Writes the "Latest" list, the essay archive and the projects section
    (today's pick first, then each category from data/projects.json) into
    index.html, between the <!-- build:NAME --> and <!-- /build:NAME --> markers.
@@ -23,6 +26,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
@@ -30,14 +34,19 @@ ESSAYS = ROOT / "data" / "essays.json"
 PROJECTS = ROOT / "data" / "projects.json"
 SITEMAP = ROOT / "sitemap.xml"
 FEED = "https://www.policygrounds.press/rss"
+SITE = "https://www.policygrounds.press/"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 LATEST_COUNT = 5
 
 
-def fetch_feed():
-    req = urllib.request.Request(FEED, headers={"User-Agent": "links-page-updater"})
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "links-page-updater"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        root = ET.fromstring(r.read())
+        return r.read()
+
+
+def fetch_feed():
+    root = ET.fromstring(get(FEED))
     items = []
     for it in root.iter("item"):
         url = (it.findtext("guid") or it.findtext("link") or "").split("?")[0].strip()
@@ -55,6 +64,52 @@ def fetch_feed():
     if not items:
         raise RuntimeError("feed had no usable items")
     return items
+
+
+def parse_homepage(page):
+    """Essays listed on the homepage: id, url and current title, no date."""
+    items = {}
+    for url, num, body in re.findall(
+            r'<a href="((?:https://www\.policygrounds\.press)?/post/(\d+)/[^"?#]+)"[^>]*>(.*?)</a>', page, re.S):
+        m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
+        title = html.unescape(re.sub(r"<!--.*?-->|<[^>]+>", "", m.group(1), flags=re.S)).strip() if m else ""
+        if title:
+            items[int(num)] = {"id": int(num), "kind": "post", "url": urljoin(SITE, html.unescape(url)), "title": title}
+    if not items:
+        raise RuntimeError("homepage had no usable essays")
+    return list(items.values())
+
+
+def parse_published(page):
+    """The publication time in an essay page's structured data."""
+    m = re.search(r'"datePublished":\s*"(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)[^"]*(?:Z|\+00:00)"', page)
+    if not m:
+        raise RuntimeError("no publication time found")
+    when = dt.datetime.fromisoformat(m.group(1)).replace(tzinfo=dt.timezone.utc)
+    return when.astimezone(IST).isoformat(timespec="seconds")
+
+
+def add_from_homepage(essays):
+    """Take current titles, and essays newer than the feed, from the homepage.
+    A problem here shows as a warning on the run and leaves the feed's items in place."""
+    try:
+        listed = parse_homepage(get(SITE).decode("utf-8"))
+    except Exception as err:
+        print(f"::warning::could not read the PolicyGrounds homepage: {err}")
+        return essays
+    by_id = {e["id"]: e for e in essays}
+    for item in listed:
+        if item["id"] in by_id:
+            by_id[item["id"]].update(item)
+            continue
+        try:
+            item["published"] = parse_published(get(item["url"]).decode("utf-8"))
+        except Exception as err:
+            print(f"::warning::skipped {item['url']}: {err}")
+            continue
+        essays.append(item)
+    essays.sort(key=sort_key, reverse=True)
+    return essays
 
 
 def sort_key(e):
@@ -147,7 +202,7 @@ def main():
     essays = json.loads(ESSAYS.read_text(encoding="utf-8"))
     before = json.dumps(essays, ensure_ascii=False)
     if "--no-fetch" not in sys.argv:
-        essays = merge(essays, fetch_feed())
+        essays = add_from_homepage(merge(essays, fetch_feed()))
     else:
         essays.sort(key=sort_key, reverse=True)
     essays_changed = json.dumps(essays, ensure_ascii=False) != before

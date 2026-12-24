@@ -3,7 +3,7 @@ name: Update essays and today's pick
 on:
   schedule:
     # 18:47 UTC is 00:17 in India, so today's pick changes just after midnight IST.
-    - cron: "47 0,6,12,18 * * *"
+    - cron: "47 */2 * * *"
   workflow_dispatch:
 
 permissions:
