@@ -8,13 +8,13 @@ The Instagram link in bio for @varnasriraman, served by GitHub Pages at <https:/
 - `data/essays.json` is the full list of PolicyGrounds essays and comics, newest first.
 - `data/projects.json` lists every project by category (civic tech, research tools, books, shops and studios). The Projects section is built from it.
 - `scripts/build.py` rewrites the parts of `index.html` that sit between `<!-- build:NAME -->` and `<!-- /build:NAME -->` markers: the Latest list, the essay archive, the Projects section and the footer date. When the essay list changes it also updates the homepage date in `sitemap.xml`.
-- `.github/workflows/update-links.yml` runs `scripts/build.py` four times a day, commits any change and asks GitHub Pages to rebuild.
+- `.github/workflows/update-links.yml` runs `scripts/build.py` every two hours, commits any change and asks GitHub Pages to rebuild.
 - `mel-101/` is the course landing page and the lesson pages. The lesson pages are marked `noindex` and left out of the sitemap, so they stay reachable from the course emails without showing up in search.
 - `assets/` holds the portrait and the image used when the link is shared.
 
 ## How the essay list updates
 
-You do not need to do anything after a new PolicyGrounds post. The workflow reads <https://www.policygrounds.press/rss>, which holds only the 20 newest items, and adds anything new to `data/essays.json`. Older essays stay in the archive. The five newest appear under "Latest from PolicyGrounds" and the rest sit in the collapsed list below them. Comics from the feed are included and marked "Comic".
+You do not need to do anything after a new PolicyGrounds post. The workflow reads <https://www.policygrounds.press/rss>, which holds only the 20 newest items, and adds anything new to `data/essays.json`. PolicyGrounds rebuilds that feed only about once a day, so the workflow also reads the PolicyGrounds homepage, which shows a new essay at once. Comics come only from the feed and can take a day to appear. Older essays stay in the archive. The five newest appear under "Latest from PolicyGrounds" and the rest sit in the collapsed list below them. Comics from the feed are included and marked "Comic".
 
 To run it by hand, open the Actions tab, choose "Update essays and today's pick" and press "Run workflow". On a computer, `python3 scripts/build.py` does the same, and `python3 scripts/build.py --no-fetch` rebuilds from `data/` without the network.
 
