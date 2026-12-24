@@ -72,6 +72,7 @@
     }
   }
   </script>
+  <script>document.documentElement.classList.add('js');</script>
   <style>
 :root {
   --bg: #F3EEE5;
@@ -339,6 +340,8 @@ form.signup button {
   cursor: pointer;
 }
 .g-recaptcha { margin: 0 0 0.8rem; min-height: 78px; }
+/* The captcha waits, collapsed, until someone uses the email box, so the button sits higher on phones. */
+.js .signup:not(.open) .g-recaptcha { height: 0; min-height: 0; margin: 0; overflow: hidden; visibility: hidden; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 1.2rem 0 0.2rem; }
 .chips button {
   font: inherit;
@@ -416,7 +419,7 @@ footer p { margin: 0.2rem 0; }
 
     <section id="many-beginnings" aria-label="Many Beginnings">
       <ul class="links">
-        <li><a href="https://manyroots.in/" class="featured"><span class="kicker">History, Religion and Philosophy</span><span class="title">Many Beginnings</span><span class="meta">A notebook on Indian history, religion, philosophy, caste and gender, with essays and a reading map.</span></a></li>
+        <li><a href="https://manyroots.in/" class="featured"><span class="kicker">History, Religion and Philosophy</span><span class="title">Many Beginnings</span><span class="meta">A notebook on history, religion and philosophy from around the world, read from India, with essays and a reading map.</span></a></li>
       </ul>
     </section>
 
@@ -567,7 +570,7 @@ footer p { margin: 0.2rem 0; }
           <li><a href="https://www.whogavetheorder.in/"><span class="title">Who Gave the Order</span><span class="meta">A citizen-led public record of when state power is used against citizens, with a source behind every claim.</span></a></li>
           <li><a href="https://www.janvayu.in/"><span class="title">JanVayu</span><span class="meta">A citizen-led national archive of India's air quality crisis.</span></a></li>
           <li><a href="https://democracybydesign.in/"><span class="title">Democracy by Design</span><span class="meta">A crowdsourced visual archive of the posters, placards and photography made by people in public movements.</span></a></li>
-          <li><a href="https://industrygroups.impactmojo.in/"><span class="title">Adani and Ambani, India's largest business houses</span><span class="meta">An open database of 386 Adani and Reliance infrastructure projects from 1999 to 2026, with a map, a searchable table and the sources behind every row.</span></a></li>
+          <li><a href="https://industrygroups.impactmojo.in/"><span class="title">Adani and Ambani, India's largest business houses</span><span class="meta">An open database of 386 Adani and Reliance infrastructure projects from 1998 to 2026, with a map, a searchable table and the sources behind every row.</span></a></li>
           <li><a href="https://policydhara.impactmojo.in/"><span class="title">PolicyDhara</span><span class="meta">An auto-updating tracker of Indian development policy across more than twenty sectors.</span></a></li>
           <li><a href="https://someperspective.info/"><span class="title">Some Perspective</span><span class="meta">India's political economy, 2004 to 2026. On 8 of 9 comparable measures, India's record since 2014 is worse than in the decade before.</span></a></li>
           <li><a href="https://varnasr.github.io/Hyderabad-Electoral-Analysis/"><span class="title">Hyderabad Electoral Analysis</span><span class="meta">Party vote shares across five old-city Hyderabad assembly seats over six elections from 1999 to 2023, from Election Commission data, with a Census 2011 look at household conditions.</span></a></li>
@@ -583,7 +586,7 @@ footer p { margin: 0.2rem 0; }
           <li><a href="https://varnasr.github.io/deveconomics-toolkit/"><span class="title">DevEconomics Toolkit</span><span class="meta">11 open-source interactive Shiny apps for development economics: impact evaluation, poverty analysis, program design, and data exploration.</span></a></li>
           <li><a href="https://varnasr.github.io/devdata-practice/"><span class="title">DevData Practice</span><span class="meta">36 generators of realistic practice datasets for development economics.</span></a></li>
           <li><a href="https://www.impactmojo.in/impactlex/"><span class="title">ImpactLex</span><span class="meta">A dictionary of development terms, defined for practitioners with South Asian examples.</span></a></li>
-          <li><a href="https://howindialives.impactmojo.in/"><span class="title">How India Lives</span><span class="meta">259 state-level choropleth maps of India's diversity.</span></a></li>
+          <li><a href="https://howindialives.impactmojo.in/"><span class="title">How India Lives</span><span class="meta">256 state-level choropleth maps of India's diversity.</span></a></li>
           <li><a href="https://varnasr.github.io/BiharParichay-Project/"><span class="title">Bihar Parichay</span><span class="meta">A comprehensive academic resource on Bihar: geography, society, economy, culture and development.</span></a></li>
           <li><a href="https://varnasr.github.io/Experiments/"><span class="title">Experiments</span><span class="meta">Tools that show their working, built to be read as much as used.</span></a></li>
         </ul>
@@ -639,8 +642,6 @@ footer p { margin: 0.2rem 0; }
   </div>
   <script>
   (function () {
-    document.documentElement.classList.add('js');
-
     // Project filter chips. Without JavaScript every category shows, with a heading.
     var chips = document.querySelector('.chips');
     if (chips) {
@@ -681,6 +682,21 @@ footer p { margin: 0.2rem 0; }
       fetch('https://assets.mailerlite.com/jsonp/2852103/forms/206179712146343741/takel').catch(function () {});
     };
     var form = document.querySelector('form.signup');
+    // Open the captcha when the email box is used. If the button is pressed first (say, after
+    // autofill), open it and wait for a second press instead of sending without a captcha.
+    var email = form.querySelector('input[type="email"]');
+    var openForm = function () { form.classList.add('open'); };
+    email.addEventListener('focus', openForm);
+    email.addEventListener('input', openForm);
+    if (document.activeElement === email) openForm();
+    form.addEventListener('click', function (e) {
+      if (form.classList.contains('open') || !e.target.closest('button[type="submit"]')) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      loadForm();
+      openForm();
+      if (!email.value) email.focus();
+    }, true);
     form.addEventListener('focusin', loadForm);
     form.addEventListener('pointerdown', loadForm);
     form.addEventListener('submit', function (e) {
