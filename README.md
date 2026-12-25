@@ -6,6 +6,7 @@ The Instagram link in bio for @varnasriraman, served by GitHub Pages at <https:/
 
 - `index.html` is the links page, with markup and CSS together.
 - `data/essays.json` is the full list of PolicyGrounds essays and comics, newest first.
+- `data/featured.json` picks the featured essay by its `id` in `data/essays.json`, with the label and description on its card. That essay is left out of the lists below it. To feature another one, change all three fields.
 - `data/projects.json` lists every project by category (civic tech, research tools, books, shops and studios). The Projects section is built from it.
 - `scripts/build.py` rewrites the parts of `index.html` that sit between `<!-- build:NAME -->` and `<!-- /build:NAME -->` markers: the Latest list, the essay archive, the Projects section and the footer date. When the essay list changes it also updates the homepage date in `sitemap.xml`.
 - `.github/workflows/update-links.yml` runs `scripts/build.py` every two hours, commits any change and asks GitHub Pages to rebuild.
