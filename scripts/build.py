@@ -8,7 +8,8 @@ What it does, in order:
    The feed is rebuilt only about once a day, so the script also reads the
    PolicyGrounds homepage, which lists new essays at once, and takes current
    titles and any essay the feed does not have yet from there.
-2. Writes the "Latest" list, the essay archive and the projects section
+2. Writes the featured essay (chosen by id in data/featured.json, and left out
+   of the lists so it is not repeated), the "Latest" list, the essay archive and the projects section
    (today's pick first, then each category from data/projects.json) into
    index.html, between the <!-- build:NAME --> and <!-- /build:NAME --> markers.
 3. Changes the footer date and the homepage lastmod in sitemap.xml only when
@@ -32,6 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
 ESSAYS = ROOT / "data" / "essays.json"
 PROJECTS = ROOT / "data" / "projects.json"
+FEATURED = ROOT / "data" / "featured.json"
 SITEMAP = ROOT / "sitemap.xml"
 FEED = "https://www.policygrounds.press/rss"
 SITE = "https://www.policygrounds.press/"
@@ -145,6 +147,13 @@ def essay_item(e, cls="", indent="        "):
             f'<span class="title">{esc(e["title"])}</span></a></li>')
 
 
+def render_featured(essays, pick):
+    e = next((e for e in essays if e["id"] == pick["id"]), None)
+    if e is None:
+        raise RuntimeError(f"featured essay {pick['id']} is not in data/essays.json")
+    return project_item({**e, "meta": pick["meta"]}, "        ", "featured", pick["kicker"])
+
+
 def render_latest(essays):
     return "\n".join(essay_item(e, "featured" if i == 0 else "") for i, e in enumerate(essays[:LATEST_COUNT]))
 
@@ -211,8 +220,11 @@ def main():
 
     today = dt.datetime.now(IST).date()
     text = INDEX.read_text(encoding="utf-8")
-    new = replace_block(text, "latest", render_latest(essays))
-    new = replace_block(new, "archive", render_archive(essays))
+    pick = json.loads(FEATURED.read_text(encoding="utf-8"))
+    listed = [e for e in essays if e["id"] != pick["id"]]
+    new = replace_block(text, "featured", render_featured(essays, pick))
+    new = replace_block(new, "latest", render_latest(listed))
+    new = replace_block(new, "archive", render_archive(listed))
     new = replace_block(new, "projects", render_projects(today))
     if essays_changed:
         stamp = f"{today.day} {today.strftime('%B %Y')}"
